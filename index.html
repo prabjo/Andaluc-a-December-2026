@@ -450,6 +450,33 @@ section.page[class*="city-"] a.ext{color:var(--accent);border-bottom-color:curre
 }
 .callout.blue{border-left-color:var(--tile);background:var(--tile-wash)}
 
+/* ---------- Porto area guide ---------- */
+.area-jump{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 22px}
+.area-jump a{
+  font-family:'IBM Plex Mono',monospace;font-size:.74rem;letter-spacing:.04em;
+  text-decoration:none;color:var(--accent);background:var(--accent-wash);
+  padding:5px 11px;border-radius:99px;border:1px solid var(--line);
+}
+.area-jump a:hover{background:var(--accent);color:#fff}
+.area{scroll-margin-top:16px}
+.area-head{display:flex;align-items:baseline;gap:10px}
+.area-num{color:var(--accent);font-weight:600;font-size:.9rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 8px}
+.tag{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.05em;padding:2px 9px;border-radius:99px}
+.tag.am{background:var(--saffron-wash);color:#B07514}
+.tag.pm{background:var(--accent-wash);color:var(--accent)}
+.tag.eve{background:#ECEAF6;color:#5B4FA0}
+.tag.kidtag{background:var(--pre-wash);color:var(--pre)}
+.tag.friends{background:var(--seville-wash);color:var(--seville)}
+.area .tagline{color:var(--ink-soft);margin:4px 0 8px}
+.area .getthere{font-size:.88rem}
+ul.spots{list-style:none;padding-left:0}
+ul.spots li{padding:5px 0;border-bottom:1px dashed var(--line)}
+ul.spots li:last-child{border-bottom:none}
+ul.spots .note{color:var(--ink-soft);font-size:.9rem}
+.kid{margin-left:4px;font-size:.85rem}
+.note-sm{color:var(--ink-soft);font-size:.88rem}
+
 footer{
   text-align:center;font-family:'IBM Plex Mono',monospace;font-size:.75rem;
   color:var(--ink-soft);padding:26px 16px 40px;border-top:1px solid var(--line);
@@ -584,7 +611,7 @@ footer{
     <thead><tr><th>Dates</th><th>Location</th><th>Nights</th><th>Getting there</th><th>Phase</th><th>Notes</th></tr></thead>
     <tbody>
       <tr class="row-pre"><td>Dec 6–7</td><td>En route</td><td>1</td><td>Flight</td><td><span class="chip pre">Pre-trip</span></td><td>Travel to Porto</td></tr>
-      <tr class="row-pre"><td>Dec 7–12</td><td><a href="#porto">Porto</a></td><td>5</td><td>—</td><td><span class="chip pre">Pre-trip</span></td><td>Independent stop before meeting the group in Seville</td></tr>
+      <tr class="row-pre"><td>Dec 7–12</td><td><a href="#porto">Porto</a></td><td>5</td><td>—</td><td><span class="chip pre">Pre-trip</span></td><td>Family of 3, two friends join for the last days</td></tr>
       <tr class="row-core"><td>Dec 12–16</td><td><a href="#seville">Seville</a></td><td>4</td><td>Flight / train</td><td><span class="chip core">Core group</span></td><td>Plazas, tapas bars, Christmas lights</td></tr>
       <tr class="row-core"><td>Dec 16–20</td><td><a href="#cadiz">Cádiz</a></td><td>4</td><td>Rental car · 1h 30m</td><td><span class="chip core">Core group</span></td><td>Coastal town hopping and seafood</td></tr>
       <tr class="row-core"><td>Dec 20–23</td><td><a href="#ronda">Ronda</a></td><td>3</td><td>Rental car · 2h 30m (6–7h scenic)</td><td><span class="chip core">Core group</span></td><td>Bridge walks, bodegas, White Villages</td></tr>
@@ -654,7 +681,8 @@ footer{
       <ul>
         <li><b>Seville &amp; Cádiz:</b> 8 adults + 2 children (ages 4 and 6)</li>
         <li><b>Ronda &amp; Granada:</b> 6 adults + 1 child (age 4)</li>
-        <li>Porto and Madrid legs are independent travel.</li>
+        <li><b>Porto:</b> family of 3; two friends join ~Dec 10–11.</li>
+        <li>Madrid leg is independent travel.</li>
       </ul>
     </div>
     <div class="card">
@@ -670,33 +698,137 @@ footer{
     </div>
   </div>
 
-  <div class="callout"><b>Top priorities right now:</b> the Christmas Day lunch in Granada, the Madrid airport hotel (still TBD), and the rental car. The Granada → Madrid AVE can't be booked yet — Renfe opens ~3 months out, so around <b>late September</b>. All city hotels are booked ✓. See <a class="ext" href="#prep">Prep &amp; Bookings</a>.</div>
+  <div class="callout"><b>Top priorities right now:</b> the Christmas Day lunch in Granada, the Madrid airport hotel (still TBD), and the rental car. The Granada → Madrid AVE (Dec 27): booking is open, so book it now if you haven't. All city hotels are booked ✓. See <a class="ext" href="#prep">Prep &amp; Bookings</a>.</div>
 </section>
 <!-- ================= PORTO ================= -->
 <section class="page city-porto" id="page-porto">
-  <div class="eyebrow"><span class="star sm"></span> Pre-trip <span class="chip pre">Independent</span></div>
+  <div class="eyebrow"><span class="star sm"></span> Pre-trip <span class="chip pre">Family of 3 + 2 friends</span></div>
   <h2 class="page-title">Porto</h2>
-  <div class="page-dates">Dec 7–12 · 5 nights</div>
-  <p class="lede">A relaxed solo/pre-group stop before flying on to meet everyone in Seville on Dec 12.</p>
+  <div class="page-dates">Dec 7–12 · 5 nights · InterContinental (Palácio das Cardosas)</div>
+  <p class="lede">Port lodges, tiled churches, the Atlantic, and Christmas lights. Organized by <b>area</b>, not by hour: pick a morning area and an evening area, and tap any name for Google Maps. 🧒 = good with a 4-year-old.</p>
 
   <div class="card">
     <h3>Hotel <span class="hotel-status booked">booked ✓</span></h3>
-    <p><a class="ext" href="https://www.ihg.com/intercontinental/hotels/us/en/porto/prtha/hoteldetail"><b>InterContinental Porto – Palácio das Cardosas (IHG)</b></a> — a converted palace on Praça da Liberdade, right in the center.</p>
+    <p><a class="ext" href="https://www.ihg.com/intercontinental/hotels/us/en/porto/prtha/hoteldetail"><b>InterContinental Porto – Palácio das Cardosas (IHG)</b></a>, a converted palace on Praça da Liberdade. Everything in areas 1–4 is walkable. <a class="ext" href="https://www.google.com/maps/search/?api=1&query=InterContinental+Porto+Pal%C3%A1cio+das+Cardosas">Map →</a></p>
   </div>
 
-  <div class="card">
-    <h3>Ideas for the week <span class="hotel-status deciding">unscheduled</span></h3>
-    <ul>
-      <li>Ribeira riverfront and Dom Luís I Bridge at sunset</li>
-      <li>Port lodge tastings across the river in Vila Nova de Gaia</li>
-      <li>Livraria Lello, São Bento station tiles, Clérigos Tower</li>
-      <li>Day trip up the Douro Valley (train or driver-guide)</li>
-      <li>Francesinha at least once — this is the city for it</li>
+  <div class="callout">⚠️ <b>Good to know:</b> <b>Tue Dec 8</b> is a national holiday in Portugal, so some shops have holiday hours. Many restaurants close Sundays or Mondays; reserve dinners. December is cool and damp, and the cobblestones get slick: bring rain shells and grippy shoes, and a carrier beats a stroller on the hills.</div>
+
+  <nav class="area-jump">
+    <a href="#porto-1">01 Baixa</a><a href="#porto-2">02 Ribeira</a><a href="#porto-3">03 Gaia</a><a href="#porto-4">04 Crystal Palace</a><a href="#porto-5">05 Foz/Matosinhos</a><a href="#porto-6">06 Serralves</a><a href="#porto-trips">Day trips</a>
+  </nav>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Family days <span class="mono" style="font-size:.8rem;color:var(--ink-soft)">Dec 7 – ~9</span></h3>
+      <p class="note-sm">Pair a morning area with an afternoon/evening area. One anchor a day, nap back at the hotel.</p>
+      <ul>
+        <li><b>Arrival (Mon Dec 7):</b> stay in <a class="ext" href="#porto-1">Baixa</a>. São Bento tiles, Aliados tree at dusk, early dinner at Brasão.</li>
+        <li><b>Gardens + river:</b> <a class="ext" href="#porto-4">Crystal Palace gardens</a> → Rua das Flores → <a class="ext" href="#porto-2">Ribeira</a>, Six Bridges cruise, Guindais funicular back up.</li>
+        <li><b>Ocean day:</b> Tram 1 to <a class="ext" href="#porto-5">Foz</a> → Sea Life → grilled-fish lunch in Matosinhos.</li>
+        <li><b>Treetops + chocolate:</b> <a class="ext" href="#porto-6">Serralves</a> morning → <a class="ext" href="#porto-3">Gaia</a> cable car + Chocolate Story.</li>
+        <li><b>Optional:</b> Guimarães by train (easy, ~75 min) if you want a day out.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>With friends <span class="mono" style="font-size:.8rem;color:var(--ink-soft)">~Dec 10 – 11</span></h3>
+      <p class="note-sm">The adult-paced days: port, wine bars, one big dinner.</p>
+      <ul>
+        <li><b>Port lodge afternoon:</b> <a class="ext" href="#porto-3">Graham's</a> (+ Cockburn's, which welcomes kids) → sunset at Jardim do Morro → Vinum or The Yeatman.</li>
+        <li><b>Douro day:</b> private driver-guide to Pinhão (<a class="ext" href="#porto-trips">details</a>), everyone tastes.</li>
+        <li><b>One big dinner:</b> Casa de Chá da Boa Nova, Antiqvvm or The Yeatman. Book <b>now</b>; December fills.</li>
+        <li><b>Wine-bar crawl:</b> Prova → Vinologia → Capela Incomum.</li>
+        <li><b>Last night (Fri Dec 11):</b> keep it early. FR5467 leaves OPO 07:10 Sat; book a taxi for ~5:00 AM (Ryanair bag drop closes 40 min before departure).</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card area" id="porto-1">
+    <div class="area-head"><span class="area-num mono">01</span><h3>Baixa &amp; Aliados — your doorstep</h3></div>
+    <div class="tags"><span class="tag am">Morning</span><span class="tag pm">Evening lights</span><span class="tag kidtag">Kid-easy</span></div>
+    <p class="tagline">The hotel sits at the foot of Avenida dos Aliados, so this is the easy default: grab coffee, wander, come back for a nap. At dusk the giant Christmas tree on Aliados lights up outside your door.</p>
+    <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/search/?api=1&query=InterContinental+Porto+Pal%C3%A1cio+das+Cardosas">You're here</a></p>
+    <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o+de+S%C3%A3o+Bento+Porto">São Bento station tile hall</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— 2-min walk; blue-and-white tile murals, free. Best first stop.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Torre+dos+Cl%C3%A9rigos+Porto">Clérigos Tower</a> <span class="note">— climb for the rooftop view; a couple hundred narrow steps.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Livraria+Lello+Porto">Livraria Lello</a> <span class="note">— timed tickets; book the first slot of the day to beat the line.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Mercado+do+Bolh%C3%A3o+Porto">Mercado do Bolhão</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— restored market for snacking, cheese, cured meats; closed Sundays.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Capela+das+Almas+Porto">Capela das Almas</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— tile-covered chapel on Rua de Santa Catarina; 2-minute photo stop.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+da+Batalha+Porto">Christmas market, Praça da Batalha</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— wooden chalets, lights, music; 2026 dates not officially posted, normally runs to ~Dec 23.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bras%C3%A3o+Cervejaria+Aliados+Porto">Brasão Aliados</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— 3-min walk; francesinha plus Portuguese classics, easy with kids.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Santiago+Rua+de+Passos+Manuel+198+Porto">Café Santiago</a> <span class="note">— the classic francesinha; very busy Fri/Sat, so go early in the week.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Conga+Casa+das+Bifanas+Porto">Conga — Casa das Bifanas</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— pork bifana sandwich; quick, cheap, local.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Manteigaria+Porto+Rua+de+Alexandre+Braga">Manteigaria</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— pastel de nata, eat it warm.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Majestic+Caf%C3%A9+Porto">Majestic Café</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— 1920s Belle Époque café; touristy but gorgeous, good for a hot-chocolate stop.</span></li></ul>
+    <h4>🍷 Drinks</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Capela+Incomum+Travessa+do+Carregal+77+Porto">Capela Incomum</a> <span class="note">— wine bar inside a 19th-century chapel; evenings only, closed Sundays.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Garrafeira+do+Carmo+Porto">Garrafeira do Carmo</a> <span class="note">— wine shop since 1957, bar since 2018; old vintages and aged tawnies by the glass.</span></li></ul>
+  </div>
+  <div class="card area" id="porto-2">
+    <div class="area-head"><span class="area-num mono">02</span><h3>Ribeira &amp; the Dom Luís I Bridge</h3></div>
+    <div class="tags"><span class="tag pm">Afternoon → sunset</span><span class="tag eve">Dinner</span><span class="tag kidtag">Kid-OK</span></div>
+    <p class="tagline">The postcard: colorful houses stacked over the river, the iron bridge overhead. Walk down, ride back up. The Guindais funicular climbs from the river to Batalha, which saves little legs and is fun for her.</p>
+    <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=InterContinental+Porto+Pal%C3%A1cio+das+Cardosas&destination=Cais+da+Ribeira+Porto&travelmode=walking">Walk ~10 min (downhill)</a> · <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Funicular+dos+Guindais+Porto">Funicular dos Guindais</a></p>
+    <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Cais+da+Ribeira+Porto">Cais da Ribeira</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— riverfront stroll and people-watching.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Six+Bridges+Cruise+Ribeira+Porto">Six Bridges river cruise</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— ~50 min on a rabelo-style boat; weather permitting, kids love it.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Ponte+Lu%C3%ADs+I+Porto">Dom Luís I Bridge — upper deck</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— walk across at sunset to Gaia; trams share the deck, so hold hands.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Igreja+de+S%C3%A3o+Francisco+Porto">Igreja de São Francisco</a> <span class="note">— gilded-wood interior that stops you in your tracks.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Pal%C3%A1cio+da+Bolsa+Porto">Palácio da Bolsa</a> <span class="note">— guided tours only; the Arab Room is the finale.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taberna+dos+Mercadores+Rua+dos+Mercadores+36+Porto">Taberna dos Mercadores</a> <span class="note">— tiny, excellent Portuguese; reserve ahead.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Escama+Rua+de+Mouzinho+da+Silveira+203+Porto">Escama</a> <span class="note">— modern seafood, evenings only.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Cantinho+do+Avillez+Porto">Cantinho do Avillez</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— chef José Avillez's relaxed spot; reliable and group-friendly.</span></li></ul>
+    <h4>🍷 Drinks</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Prova+Rua+de+Ferreira+Borges+86+Porto">Prova</a> <span class="note">— Porto's best-loved wine bar; owner pours from all over Portugal.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Wine+Quay+Bar+Cais+da+Estiva+Porto">Wine Quay Bar</a> <span class="note">— river-view terrace, cheese and tinned fish; closed Sundays.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Vinologia+Rua+de+S%C3%A3o+Jo%C3%A3o+28+Porto">Vinologia</a> <span class="note">— port-only bar with ~200 ports; do a flight here if you skip a lodge.</span></li></ul>
+  </div>
+  <div class="card area" id="porto-3">
+    <div class="area-head"><span class="area-num mono">03</span><h3>Vila Nova de Gaia — the port lodges</h3></div>
+    <div class="tags"><span class="tag pm">Afternoon tastings</span><span class="tag eve">Sunset + dinner</span><span class="tag friends">Great with friends</span></div>
+    <p class="tagline">Across the river, where port has aged for centuries. Tour one or two lodges, ride the cable car, then watch the sun go down over Porto from Jardim do Morro.</p>
+    <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=InterContinental+Porto+Pal%C3%A1cio+das+Cardosas&destination=Cais+de+Gaia+Vila+Nova+de+Gaia&travelmode=walking">Walk ~20 min across the bridge</a> · <a class="ext" href="https://gaiacablecar.com/">Gaia Cable Car</a></p>
+    <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://grahams-port.com/visit-us">Graham's Port Lodge</a> <span class="note">— uphill, best view of any lodge; ~1h45 tour, tastings up to vintage and 30-year tawny. Book ahead.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Cockburn%27s+Lodge+Vila+Nova+de+Gaia">Cockburn's Lodge</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— working cooperage; children welcome on tours.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taylor%27s+Port+Lodge+Vila+Nova+de+Gaia">Taylor's</a> <span class="note">— one of the grand old houses (est. 1692); check whether a slot is needed.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=C%C3%A1lem+Cellars+Vila+Nova+de+Gaia">Cálem</a> <span class="note">— on the waterfront; tour + tasting + fado show (~1.5h) is a great evening.</span></li><li><a class="ext" href="https://gaiacablecar.com/">Gaia Cable Car</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— ~4-min ride from the riverfront to Jardim do Morro; €10/ride; closes earlier in winter.</span></li><li><a class="ext" href="https://www.wow.pt/">WOW — The Chocolate Story</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— the kid-win museum in the WOW complex (5 museums in old wine warehouses).</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Jardim+do+Morro+Vila+Nova+de+Gaia">Jardim do Morro / Serra do Pilar</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— sunset viewpoint over the whole city.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Vinum+Restaurant+Graham%27s+Vila+Nova+de+Gaia">Vinum at Graham's</a> <span class="note">— Douro/Minho cooking with river views, steak and wine focus.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=The+Yeatman+Restaurant+Vila+Nova+de+Gaia">The Yeatman</a> <span class="note">— 2 Michelin stars, the big-night splurge; book now.</span></li></ul>
+    
+  </div>
+  <div class="card area" id="porto-4">
+    <div class="area-head"><span class="area-num mono">04</span><h3>Miragaia &amp; Crystal Palace Gardens</h3></div>
+    <div class="tags"><span class="tag am">Morning</span><span class="tag kidtag">Best for her</span></div>
+    <p class="tagline">Your daughter's morning: a free hilltop park with peacocks wandering around, playgrounds and river views, and Porto's most kid-focused museum just downhill.</p>
+    <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=InterContinental+Porto+Pal%C3%A1cio+das+Cardosas&destination=Jardins+do+Pal%C3%A1cio+de+Cristal+Porto&travelmode=walking">Walk ~15 min</a></p>
+    <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Jardins+do+Pal%C3%A1cio+de+Cristal+Porto">Jardins do Palácio de Cristal</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— free; peacocks and chickens roam, playgrounds, Douro viewpoints.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=World+of+Discoveries+Rua+de+Miragaia+106+Porto">World of Discoveries</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— interactive maritime museum and an indoor boat ride; good rainy-day pick (the boat ride can startle sensitive kids).</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Rua+das+Flores+Porto">Rua das Flores</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— pedestrian street of shops and cafés on the walk back.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Antiqvvm+Porto">Antiqvvm</a> <span class="note">— 2 Michelin stars inside the gardens; a friends lunch or dinner with a view.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Mercado+do+Bolh%C3%A3o+Porto">Picnic from Bolhão</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— grab cheese, bread, fruit, and eat it in the gardens.</span></li></ul>
+    
+  </div>
+  <div class="card area" id="porto-5">
+    <div class="area-head"><span class="area-num mono">05</span><h3>Foz do Douro &amp; Matosinhos — the Atlantic</h3></div>
+    <div class="tags"><span class="tag pm">Midday → sunset</span><span class="tag kidtag">Kid-great</span><span class="tag friends">Seafood lunch</span></div>
+    <p class="tagline">The river meets the ocean. Winter waves crash over the Felgueiras lighthouse, which is dramatic. Then Matosinhos, where the whole street grills fish on the sidewalk.</p>
+    <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=InterContinental+Porto+Pal%C3%A1cio+das+Cardosas&destination=Infante+Tram+Stop+Porto&travelmode=walking">Tram 1 from Infante (scenic)</a> · <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=InterContinental+Porto+Pal%C3%A1cio+das+Cardosas&destination=SEA+LIFE+Porto&travelmode=transit">Uber/transit ~20–25 min</a></p>
+    <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=SEA+LIFE+Porto">SEA LIFE Porto</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— underwater tunnel, turtles, rock pools; daily 10–6.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Farolim+de+Felgueiras+Porto">Felgueiras lighthouse &amp; Foz promenade</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— walk the seawall; stay back on rough days.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Parque+da+Cidade+Porto">Parque da Cidade</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— Porto's huge free park, right by Sea Life.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Linha+1+El%C3%A9trico+Infante+Passeio+Alegre+Porto">Tram line 1</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— vintage tram along the river to Foz; check winter frequency.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Rua+Her%C3%B3is+de+Fran%C3%A7a+Matosinhos">Rua Heróis de França (grill street)</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— pick any place with a grill out front.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Salta+o+Muro+Matosinhos">Salta o Muro</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— grilled sardines, octopus rice; local favorite.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Tito+2+Matosinhos">Tito 2</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— grilled fish over charcoal; simple and excellent.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=O+Gaveto+Matosinhos">O Gaveto</a> <span class="note">— the dressier seafood house (shellfish, rice).</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Pedro+Lemos+Porto">Pedro Lemos</a> <span class="note">— 1 Michelin star in old Foz; date-night option.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Casa+de+Ch%C3%A1+da+Boa+Nova+Le%C3%A7a+da+Palmeira">Casa de Chá da Boa Nova</a> <span class="note">— 2 Michelin stars in a Siza-designed tea house on the rocks. The ultimate friends dinner, so book ASAP.</span></li></ul>
+    
+  </div>
+  <div class="card area" id="porto-6">
+    <div class="area-head"><span class="area-num mono">06</span><h3>Serralves &amp; Boavista</h3></div>
+    <div class="tags"><span class="tag am">Morning</span><span class="tag kidtag">Kid-great</span></div>
+    <p class="tagline">Gardens, art and a treetop walk. An easy, calm morning, plus Casa da Música for an evening concert.</p>
+    <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=InterContinental+Porto+Pal%C3%A1cio+das+Cardosas&destination=Funda%C3%A7%C3%A3o+de+Serralves+Porto&travelmode=driving">Uber ~15 min</a></p>
+    <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Funda%C3%A7%C3%A3o+de+Serralves+Porto">Serralves Park + Treetop Walk</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— park ticket includes the treetop walk; farm animals too; ~10–7.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Museu+de+Serralves+Porto">Serralves Museum</a> <span class="note">— contemporary art; add-on ticket.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Casa+da+M%C3%BAsica+Porto">Casa da Música</a> <span class="note">— Christmas concerts through December; check the program.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Lemos+Caf%C3%A9+Porto">Lemos Café</a><span class="kid" title="Good with a 4-year-old">🧒</span> <span class="note">— small, traditional; a francesinha with a local following.</span></li></ul>
+    
+  </div>
+  <div class="card area" id="porto-trips">
+    <div class="area-head"><span class="area-num mono">→</span><h3>Day trips &amp; the car question</h3></div>
+    <p class="tagline"><b>Skip the car in Porto itself</b> (hills, one-way streets, paid parking). Walking + Uber/Bolt covers everything above. If you want one, rent it for a <b>single day</b>, and remember the driver can't taste.</p>
+    <h4>🍇 Douro Valley (Pinhão)</h4>
+    <ul class="spots">
+      <li><a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=InterContinental+Porto+Pal%C3%A1cio+das+Cardosas&destination=Pinh%C3%A3o+Station&travelmode=transit">Train from São Bento</a><span class="note"> — ~2.5h each way along the river, scenic; fewer trains in winter. A long day for a 4-year-old.</span></li>
+      <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Quinta+do+Bomfim+Pinh%C3%A3o">Quinta do Bomfim</a><span class="note"> — Symington quinta walkable from Pinhão station; winter hours ~9:30–6:30, last visit 5 PM.</span></li>
+      <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Cais+do+Pinh%C3%A3o">Pinhão river boats</a><span class="note"> — 1-hour cruises from the quay.</span></li>
+      <li><b>Best with friends:</b> <span class="note">a private driver-guide (2 quintas + lunch) so everyone can taste. Book 1–2 days ahead.</span></li>
     </ul>
-    <p class="callout" style="margin-bottom:0">Nothing locked in for Porto yet — treat this as an open week and book the Douro day trip if the weather looks good.</p>
+    <h4>🏰 Guimarães + Braga</h4>
+    <ul class="spots">
+      <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Guimar%C3%A3es+historic+centre">Guimarães</a><span class="kid" title="Good with a 4-year-old">🧒</span><span class="note"> — UNESCO old town, "birthplace of Portugal", castle. Urban train from São Bento ~75–80 min, no reservation.</span></li>
+      <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bom+Jesus+do+Monte+Braga">Bom Jesus do Monte, Braga</a><span class="kid" title="Good with a 4-year-old">🧒</span><span class="note"> — water-powered funicular from 1882 up to the sanctuary, a big kid hit. Braga is ~1h by train. Both cities in one day works best by car.</span></li>
+    </ul>
+    <h4>🛶 Aveiro + Costa Nova</h4>
+    <ul class="spots">
+      <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Aveiro+canals+moliceiro">Aveiro canals</a><span class="kid" title="Good with a 4-year-old">🧒</span><span class="note"> — ~1h urban train from São Bento; moliceiro boat ride, ovos moles sweets. Taxi to the striped houses of <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Costa+Nova+%C3%8Dlhavo">Costa Nova</a>.</span></li>
+    </ul>
+    <p class="map-links"><a class="ext" href="https://www.cp.pt/">CP train timetables →</a></p>
+  </div>
+  <div class="card">
+    <h3>Eat &amp; drink at least once</h3>
+    <ul>
+      <li><b>Francesinha</b>: the meat-stacked, sauce-drowned sandwich. Café Santiago or Brasão.</li>
+      <li><b>Bifana</b>: pork sandwich at Conga.</li>
+      <li><b>Pastel de nata</b>, warm, from Manteigaria.</li>
+      <li><b>Grilled fish</b> on Rua Heróis de França, Matosinhos.</li>
+      <li><b>Port, by style:</b> start with a white port &amp; tonic, then LBV → 20-yr tawny → vintage. Douro reds are worth ordering too.</li>
+    </ul>
   </div>
 
-  <div class="travel"><span class="mode">Next → Seville, Dec 12 <span class="hotel-status booked">booked ✓</span></span><span class="dur">Ryanair FR5467 · Sat Dec 12 · OPO 07:10 → SVQ 09:25 · res <span class="mono">M6175A</span> · seats 15D/E/F · 20kg checked + 10kg cabin bags · Family Plus</span></div>
+  <div class="travel"><span class="mode">Next → Seville, Dec 12 <span class="hotel-status booked">booked ✓</span></span><span class="dur">Ryanair FR5467 · Sat Dec 12 · OPO 07:10 → SVQ 09:25 · res <span class="mono">M6175A</span> · seats 15D/E/F · 20kg checked + 10kg cabin bags · Family Plus</span> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=InterContinental+Porto+Pal%C3%A1cio+das+Cardosas&destination=Porto+Airport+OPO&travelmode=driving">Hotel → airport →</a></div>
 </section>
 
 <!-- ================= SEVILLE ================= -->
@@ -1027,7 +1159,7 @@ footer{
       <li><input type="checkbox" id="c6b" checked><span class="pri p2">✓ BOOKED</span><label for="c6b"><b>La Melonera winery — Dec 21, 12:30 PM · 6 people.</b><span class="note">Finca La Melonera, Ronda. Allergies/special requests (and the birthdays!): <span class="mono">visit@lamelonera.com</span></span></label></li>
       <li><input type="checkbox" id="c6c" checked><span class="pri p2">✓ BOOKED</span><label for="c6c"><b>Dinner at Tragatá — Ronda, Tue Dec 22, 8:00 PM.</b><span class="note">7 people (6 adults + 1 four-year-old, no high chair needed) · confirmed by Tragatá (952 877 209).</span></label></li>
       <li><input type="checkbox" id="c7"><span class="pri p2">SOON</span><label for="c7"><b>Rental car: pick up Seville Dec 16 (10 AM) → drop off Granada Dec 24.</b><span class="note">One continuous rental covers Seville → Cádiz → Ronda → Granada. Dropping it off the morning of Alhambra day avoids parking in central Granada altogether.</span></label></li>
-      <li><input type="checkbox" id="c8"><span class="pri p2">SOON</span><label for="c8"><b>Granada → Madrid AVE, Sun Dec 27.</b><span class="note">Renfe typically opens booking ~3 months out — so around <b>late September 2026</b> for this trip. Direct trains run roughly hourly; a late-morning departure (e.g. ~11:13 AM, arriving ~2:57 PM) fits the "arrive mid-afternoon" plan well. Book at <a class="ext" href="https://www.renfe.com/es/en">renfe.com</a> the moment the window opens — AVE seats sell out over Christmas week.</span></label></li>
+      <li><input type="checkbox" id="c8"><span class="pri p2">SOON</span><label for="c8"><b>Granada → Madrid AVE, Sun Dec 27.</b><span class="note">The booking window is open now. Direct trains run roughly hourly; a late-morning departure (e.g. ~11:13 AM, arriving ~2:57 PM) fits the "arrive mid-afternoon" plan well. Book at <a class="ext" href="https://www.renfe.com/es/en">renfe.com</a> the moment the window opens — AVE seats sell out over Christmas week.</span></label></li>
       <li><input type="checkbox" id="c9"><span class="pri p3">LATER</span><label for="c9"><b>Royal Alcázar first-entry tickets + Seville Cathedral &amp; Giralda.</b><span class="note">Book the Alcázar's first morning slot for Dec 13.</span></label></li>
       <li><input type="checkbox" id="c10"><span class="pri p3">LATER</span><label for="c10"><b>Private Alhambra guide for Dec 24.</b><span class="note">Strongly recommended for 6 adults + a 4-year-old.</span></label></li>
       <li><input type="checkbox" id="c11"><span class="pri p3">LATER</span><label for="c11"><b>Group dinner reservations.</b><span class="note">La Brunilda booked ✓ (Sun Dec 13, 8:30 PM, 8 people). Still open: Abades Triana, El Rinconcillo, flamenco show.</span></label></li>
@@ -1072,7 +1204,7 @@ footer{
       <h3>Good to know</h3>
       <ul>
         <li><b>Cádiz parking:</b> Muelle Reina Sofía or SABA train-station garage, both &lt;$12/day; Parador has its own garage (~$21)</li>
-        <li><b>Ronda ZTL:</b> Parador is inside the restricted traffic zone — hotel needs your plate number ahead of time</li>
+        <li><b>Ronda:</b> Catalonia Reina Victoria has paid on-site parking, so there's no old-town traffic-zone hassle</li>
         <li><b>Granada:</b> car returns Dec 24 — after that, taxi up to viewpoints, walk down</li>
         <li><b>Dec 25–26:</b> many attractions closed or on holiday hours — plans lean on food, walks, and lights those days</li>
         <li><b>Pack:</b> December in Andalucía is mild by day (55–65°F) but cold at night, especially Ronda and Granada — layers and a warm jacket</li>
@@ -1103,6 +1235,14 @@ footer{
   }
   function route(){
     var id = (location.hash || '#route').replace('#','');
+    /* anchors inside a page (e.g. #porto-3): open that page, then scroll to the anchor */
+    var el = document.getElementById(id);
+    var pg = el && !el.classList.contains('page') && el.closest ? el.closest('section.page') : null;
+    if(pg){
+      show(pg.id.replace('page-',''));
+      el.scrollIntoView({block:'start'});
+      return;
+    }
     show(id);
   }
   window.addEventListener('hashchange', route);
