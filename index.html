@@ -488,6 +488,23 @@ ul.spots .note{color:var(--ink-soft);font-size:.9rem}
   font-family:'Fraunces',serif;font-weight:600;font-size:1.4rem;color:var(--accent);
 }
 .local-card h4{margin-top:18px}
+.sev-map-wrap{padding:14px 14px 10px}
+.sev-map{width:100%;height:auto;display:block;max-width:760px;margin:0 auto}
+.sev-map .zone{fill:var(--seville-wash);stroke:var(--seville);stroke-width:1.5;stroke-dasharray:5 4;transition:fill .15s}
+.sev-map a:hover .zone,.sev-map a:focus .zone{fill:#F6D3BF}
+.sev-map .num{fill:var(--seville)}
+.sev-map .numt{fill:#fff;font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600}
+.sev-map .lbl{fill:var(--ink);font-family:'Fraunces',serif;font-size:15px;font-weight:600}
+.sev-map .sub{fill:var(--ink-soft);font-family:'Karla',sans-serif;font-size:11px}
+.sev-map .walk{fill:var(--seville);font-family:'IBM Plex Mono',monospace;font-size:10.5px}
+.sev-map .river{fill:none;stroke:#A9CFDB;stroke-width:26;stroke-linecap:round}
+.sev-map .rivert{fill:#4F8FA6;font-family:'Karla',sans-serif;font-style:italic;font-size:12px;letter-spacing:.08em}
+.sev-map .bridge{stroke:#B8AFA0;stroke-width:5}
+.sev-map .lm{fill:var(--ink-soft);font-family:'Karla',sans-serif;font-size:10.5px}
+.sev-map .dot{fill:var(--ink-soft)}
+.sev-map .hotel{fill:var(--saffron, #D9A400)}
+.sev-map .hotelt{fill:var(--ink);font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600}
+.sev-map-note{font-size:.82rem;color:var(--ink-soft);text-align:center;margin:6px 0 0}
 .dish-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
 .dish{padding:0;overflow:hidden;display:flex;flex-direction:column}
 .dish figure{margin:0;aspect-ratio:4/3;background:var(--accent-wash);overflow:hidden}
@@ -1009,6 +1026,53 @@ footer{
       </div>
       <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Chocolate%20with%20churros.jpg">Wikimedia Commons</a> (free license, see file page)</p>
     </div>
+  </div>
+
+  <div class="guide-divider" id="sev-map"><span class="star sm"></span> Seville neighborhood map</div>
+  <div class="card sev-map-wrap">
+    <svg class="sev-map" viewBox="0 0 600 740" role="img" aria-label="Simplified map of the six Seville areas in the guide below, with the hotel in Salvador and Alfalfa">
+      <rect x="0" y="0" width="600" height="740" fill="var(--plaster)" rx="8"/>
+      <text class="lm" x="575" y="28" text-anchor="end">N ↑</text>
+      <path class="river" d="M205 0 C212 140 200 260 205 340 S214 520 248 600 S300 700 300 740"/>
+      <text class="rivert" transform="translate(188 250) rotate(-88)" text-anchor="middle">GUADALQUIVIR</text>
+      <line class="bridge" x1="186" y1="400" x2="226" y2="400"/>
+      <a href="#sev-5" aria-label="05 Feria · Alameda"><path class="zone" d="M250 50 Q330 25 470 55 Q520 120 480 190 Q380 215 270 185 Q225 120 250 50Z"/>
+        <circle class="num" cx="370" cy="101" r="13"/><text class="numt" x="370" y="105" text-anchor="middle">05</text>
+        <text class="lbl" x="370" y="131" text-anchor="middle">Feria · Alameda</text>
+        <text class="sub" x="370" y="147" text-anchor="middle">San Lorenzo · Mercado de Feria</text>
+        <text class="walk" x="370" y="162" text-anchor="middle">🚶 ~10 min</text></a>
+      <a href="#sev-1" aria-label="01 Salvador · Alfalfa"><path class="zone" d="M285 215 Q390 200 500 225 Q525 290 490 340 Q390 355 300 335 Q265 280 285 215Z"/>
+        <circle class="num" cx="395" cy="266" r="13"/><text class="numt" x="395" y="270" text-anchor="middle">01</text>
+        <text class="lbl" x="395" y="296" text-anchor="middle">Salvador · Alfalfa</text>
+        <text class="sub" x="395" y="312" text-anchor="middle">Las Setas · your doorstep</text>
+        <text class="walk" x="395" y="327" text-anchor="middle">★ hotel here</text></a>
+      <a href="#sev-3" aria-label="03 El Arenal"><path class="zone" d="M232 360 Q290 350 330 372 Q345 440 325 520 Q275 535 240 515 Q222 440 232 360Z"/>
+        <circle class="num" cx="285" cy="421" r="13"/><text class="numt" x="285" y="425" text-anchor="middle">03</text>
+        <text class="lbl" x="285" y="451" text-anchor="middle">El Arenal</text>
+        <text class="sub" x="285" y="467" text-anchor="middle">Bullring · La Brunilda</text>
+        <text class="walk" x="285" y="482" text-anchor="middle">🚶 ~15 min</text></a>
+      <a href="#sev-2" aria-label="02 Santa Cruz"><path class="zone" d="M355 365 Q450 352 540 375 Q560 445 525 515 Q440 530 360 510 Q340 440 355 365Z"/>
+        <circle class="num" cx="450" cy="421" r="13"/><text class="numt" x="450" y="425" text-anchor="middle">02</text>
+        <text class="lbl" x="450" y="451" text-anchor="middle">Santa Cruz</text>
+        <text class="sub" x="450" y="467" text-anchor="middle">Alcázar · Cathedral</text>
+        <text class="walk" x="450" y="482" text-anchor="middle">🚶 ~12 min</text></a>
+      <a href="#sev-4" aria-label="04 Triana"><path class="zone" d="M30 300 Q110 280 175 305 Q190 400 175 495 Q100 515 35 495 Q15 400 30 300Z"/>
+        <circle class="num" cx="105" cy="376" r="13"/><text class="numt" x="105" y="380" text-anchor="middle">04</text>
+        <text class="lbl" x="105" y="406" text-anchor="middle">Triana</text>
+        <text class="sub" x="105" y="422" text-anchor="middle">Market · Calle Betis</text>
+        <text class="walk" x="105" y="437" text-anchor="middle">🚶 ~20 min</text></a>
+      <a href="#sev-6" aria-label="06 Plaza de España"><path class="zone" d="M330 560 Q440 545 560 570 Q585 640 545 705 Q440 720 345 700 Q315 630 330 560Z"/>
+        <circle class="num" cx="450" cy="616" r="13"/><text class="numt" x="450" y="620" text-anchor="middle">06</text>
+        <text class="lbl" x="450" y="646" text-anchor="middle">Plaza de España</text>
+        <text class="sub" x="450" y="662" text-anchor="middle">María Luisa Park</text>
+        <text class="walk" x="450" y="677" text-anchor="middle">🚕 ~10 min / 🚶 ~25</text></a>
+      <g aria-hidden="true">
+        <circle class="hotel" cx="430" cy="240" r="8"/><text class="hotelt" x="442" y="244">H10</text>
+        <circle class="dot" cx="315" cy="495" r="3.5"/><text class="lm" x="309" y="508" text-anchor="end">Torre del Oro</text>
+        <circle class="dot" cx="420" cy="385" r="3.5"/><text class="lm" x="428" y="389">Cathedral</text>
+      </g>
+    </svg>
+    <p class="sev-map-note">Simplified sketch, not to scale. Tap an area to jump to it below, or open the <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=H10+Casa+de+la+Plata+Sevilla">real map from the hotel</a>.</p>
   </div>
 
   <div class="guide-divider"><span class="star sm"></span> Explore Seville by area <span class="chip core">Full group</span></div>
