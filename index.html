@@ -504,6 +504,13 @@ ul.spots .note{color:var(--ink-soft);font-size:.9rem}
 .sev-map .dot{fill:var(--ink-soft)}
 .sev-map .hotel{fill:var(--saffron, #D9A400)}
 .sev-map .hotelt{fill:var(--ink);font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600}
+.cad-map .zone{fill:var(--cadiz-wash);stroke:var(--cadiz)}
+.cad-map a:hover .zone,.cad-map a:focus .zone{fill:#C6E6E8}
+.cad-map .num{fill:var(--cadiz)}
+.cad-map .walk{fill:var(--cadiz)}
+.cad-map .sea{fill:#D6EAF0}
+.cad-map .land{fill:var(--plaster);stroke:#B8AFA0;stroke-width:1.5}
+.cad-map .seat{fill:#4F8FA6;font-family:'Karla',sans-serif;font-style:italic;font-size:12px;letter-spacing:.08em}
 .sev-map-note{font-size:.82rem;color:var(--ink-soft);text-align:center;margin:6px 0 0}
 .dish-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
 .dish{padding:0;overflow:hidden;display:flex;flex-direction:column}
@@ -1189,16 +1196,82 @@ footer{
   <p class="callout">Days marked <b>draft</b> are suggestions to react to — nothing here is booked yet.</p>
 
   
+  <div class="guide-divider" id="cad-map"><span class="star sm"></span> Cádiz neighborhood map</div>
+  <div class="card sev-map-wrap">
+    <svg class="sev-map cad-map" viewBox="0 0 600 640" role="img" aria-label="Simplified map of the five Old Cádiz areas in the guide below, with the Parador on the northwest shore by Parque Genovés">
+      <rect class="sea" x="0" y="0" width="600" height="640" rx="8"/>
+      <text class="lm" x="575" y="28" text-anchor="end">N ↑</text>
+      <path class="land" d="M70 175 Q140 95 280 85 Q420 80 520 150 Q585 220 575 330 Q565 420 520 470 L560 640 L470 640 L455 495 Q360 520 250 500 Q120 470 65 390 Q30 290 70 175Z"/>
+      <text class="seat" x="90" y="560">ATLANTIC</text>
+      <text class="seat" x="440" y="60">BAY OF CÁDIZ</text>
+      <a href="#cad-5" aria-label="05 Mina · San Antonio"><path class="zone" d="M200 110 Q300 95 400 115 Q420 170 395 225 Q300 240 210 220 Q185 165 200 110Z"/>
+        <circle class="num" cx="300" cy="140" r="13"/><text class="numt" x="300" y="144" text-anchor="middle">05</text>
+        <text class="lbl" x="300" y="170" text-anchor="middle">Mina · San Antonio</text>
+        <text class="sub" x="300" y="186" text-anchor="middle">Museo de Cádiz · wine bars</text>
+        <text class="walk" x="300" y="201" text-anchor="middle">🚶 ~10 min</text></a>
+      <a href="#cad-1" aria-label="01 La Viña · La Caleta"><path class="zone" d="M75 235 Q130 215 190 240 Q205 320 190 405 Q130 420 85 395 Q60 315 75 235Z"/>
+        <circle class="num" cx="135" cy="278" r="13"/><text class="numt" x="135" y="282" text-anchor="middle">01</text>
+        <text class="lbl" x="135" y="308" text-anchor="middle">La Viña</text>
+        <text class="sub" x="135" y="324" text-anchor="middle">La Caleta · castles</text>
+        <text class="walk" x="135" y="339" text-anchor="middle">★ your doorstep</text></a>
+      <a href="#cad-2" aria-label="02 Mercado · Candelaria"><path class="zone" d="M215 250 Q305 238 395 255 Q410 310 395 365 Q305 378 220 362 Q200 305 215 250Z"/>
+        <circle class="num" cx="305" cy="282" r="13"/><text class="numt" x="305" y="286" text-anchor="middle">02</text>
+        <text class="lbl" x="305" y="312" text-anchor="middle">Mercado · Candelaria</text>
+        <text class="sub" x="305" y="328" text-anchor="middle">Torre Tavira · freidurías</text>
+        <text class="walk" x="305" y="343" text-anchor="middle">🚶 ~15 min</text></a>
+      <a href="#cad-3" aria-label="03 El Pópulo · Cathedral"><path class="zone" d="M250 390 Q340 378 430 392 Q445 440 425 480 Q340 495 260 482 Q238 435 250 390Z"/>
+        <circle class="num" cx="340" cy="418" r="13"/><text class="numt" x="340" y="422" text-anchor="middle">03</text>
+        <text class="lbl" x="340" y="448" text-anchor="middle">El Pópulo</text>
+        <text class="sub" x="340" y="464" text-anchor="middle">Cathedral · Roman theater</text>
+        <text class="walk" x="340" y="477" text-anchor="middle">🚶 ~15 min</text></a>
+      <a href="#cad-4" aria-label="04 Santa María"><path class="zone" d="M420 240 Q490 225 555 260 Q565 330 545 400 Q490 420 445 405 Q415 320 420 240Z"/>
+        <circle class="num" cx="490" cy="280" r="13"/><text class="numt" x="490" y="284" text-anchor="middle">04</text>
+        <text class="lbl" x="490" y="310" text-anchor="middle">Santa María</text>
+        <text class="sub" x="490" y="326" text-anchor="middle">Flamenco barrio</text>
+        <text class="walk" x="490" y="341" text-anchor="middle">🚶 ~20 min</text></a>
+      <g aria-hidden="true">
+        <circle class="hotel" cx="125" cy="190" r="8"/><text class="hotelt" x="85" y="170">Parador</text>
+        <circle class="dot" cx="70" cy="330" r="3.5"/><text class="lm" x="62" y="350" text-anchor="start">La Caleta</text>
+        <circle class="dot" cx="365" cy="395" r="3.5"/><text class="lm" x="372" y="388">Cathedral</text>
+        <circle class="dot" cx="470" cy="455" r="3.5"/><text class="lm" x="478" y="459">Puerta de Tierra</text>
+        <text class="lm" x="515" y="560" text-anchor="middle">↓ Playa de la Victoria</text>
+        <text class="lm" x="515" y="575" text-anchor="middle">🚕 ~10 min</text>
+      </g>
+    </svg>
+    <p class="sev-map-note">Simplified sketch, not to scale. Tap an area to jump to it below, or open the <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Parador+de+C%C3%A1diz">real map from the Parador</a>.</p>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Book ahead in Cádiz</h3>
+      <ul>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=El+Faro+de+C%C3%A1diz+Calle+San+F%C3%A9lix+15">El Faro de Cádiz</a> — Kathy's birthday pick (Thu Dec 17); not booked yet</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taberna+La+Sorpresa+Calle+Arbol%C3%AD+4+C%C3%A1diz">Taberna La Sorpresa</a> — <span class="mono">956 22 12 32</span>; bookings advised</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Nono+Calle+Valverde+13+C%C3%A1diz">Bar Nono</a> — <span class="mono">679 334 280</span>; reservations essential</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Mes%C3%B3n+Cumbres+Mayores+Calle+Zorrilla+4+C%C3%A1diz">Mesón Cumbres Mayores</a> — reservations needed</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Walk-in only</h3>
+      <ul>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taberna+Casa+Manteca+C%C3%A1diz">Casa Manteca</a> — packed standing room; go right at opening</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Casa+Pepe+Calle+de+la+Rosa+28+C%C3%A1diz">Casa Pepe</a> — cheap, huge tapas list, no bookings</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Freidur%C3%ADa+Las+Flores+Plaza+Topete+4+C%C3%A1diz">Freiduría Las Flores</a> — counter or takeaway cones</li>
+      </ul>
+      <p style="color:var(--ink-soft);font-size:.9rem">Hours not verified for December. Call before you go; Cádiz bars often close one weekday and some shut early in winter.</p>
+    </div>
+  </div>
+
   <div class="guide-divider"><span class="star sm"></span> Explore Cádiz by area <span class="chip core">Full group</span></div>
   <p class="lede" style="margin-bottom:10px">Built around Kathy's birthday in Old Cádiz (Thu Dec 17) and the two draft days (Fri/Sat). The car is with you, so the sherry towns are in play. Tap any name for Google Maps. 🧒 = kid-friendly · 🧭 = local picks.</p>
-  <nav class="area-jump"><a href="#cad-1">01 La Viña</a><a href="#cad-2">02 Mercado</a><a href="#cad-3">03 Pópulo</a><a href="#cad-4">04 Santa María</a><a href="#cad-trips">Day trips</a><a href="#cad-golf">⛳ Golf</a></nav>
+  <nav class="area-jump"><a href="#cad-1">01 La Viña</a><a href="#cad-2">02 Mercado</a><a href="#cad-3">03 Pópulo</a><a href="#cad-4">04 Santa María</a><a href="#cad-5">05 Mina/San Antonio</a><a href="#cad-trips">Day trips</a><a href="#cad-golf">⛳ Golf</a></nav>
   <div class="card area" id="cad-1">
     <div class="area-head"><span class="area-num mono">01</span><h3>La Viña &amp; La Caleta — your doorstep</h3></div>
     <div class="tags"><span class="tag pm">Sunset</span><span class="tag eve">Birthday dinner</span><span class="tag kidtag">Kid-OK</span></div>
     <p class="tagline">The old fishermen's quarter next to the Parador. Locals walk to La Caleta for sunset and go out to eat later.</p>
     <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=Parador+de+C%C3%A1diz&destination=Barrio+de+la+Vi%C3%B1a+C%C3%A1diz&travelmode=walking">You're here</a></p>
     <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Playa+de+la+Caleta+C%C3%A1diz">La Caleta + the castles</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— the little beach between Santa Catalina and San Sebastián castles; walk the causeway at sunset.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Parque+Genov%C3%A9s+C%C3%A1diz">Parque Genovés</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— topiary garden next to the Parador with a playground.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=%C3%81rbol+del+Mora+C%C3%A1diz">Árbol del Mora</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— small garden under a historic mulberry tree overlooking La Caleta.</span></li></ul>
-    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=El+Faro+de+C%C3%A1diz+Calle+San+F%C3%A9lix+15">El Faro de Cádiz</a> <span class="note">— classic seafood restaurant in La Viña, a strong pick for Kathy's birthday dinner. Reserve.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taberna+Casa+Manteca+C%C3%A1diz">Taberna Casa Manteca</a> <span class="note">— since 1953; cold tapas only (chicharrones, payoyo cheese) with manzanilla.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Mes%C3%B3n+Cumbres+Mayores+C%C3%A1diz">Mesón Cumbres Mayores</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— Iberian pork is the house specialty.</span></li></ul><div class="local"><h4>🧭 Like a local</h4><p class="note-sm">La Viña is the heart of Carnival and flamenco.</p><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Plaza+T%C3%ADo+de+la+Tiza+C%C3%A1diz">Plaza Tío de la Tiza</a> <span class="note">— small square of neighborhood bars (Bar Pájaro Pinto).</span></li></ul></div>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=El+Faro+de+C%C3%A1diz+Calle+San+F%C3%A9lix+15">El Faro de Cádiz</a> <span class="note">— classic seafood restaurant in La Viña, a strong pick for Kathy's birthday dinner. Reserve.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taberna+Casa+Manteca+C%C3%A1diz">Taberna Casa Manteca</a> <span class="note">— since 1953; cold tapas only (chicharrones, payoyo cheese) with manzanilla.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Mes%C3%B3n+Cumbres+Mayores+C%C3%A1diz">Mesón Cumbres Mayores</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— Iberian pork is the house specialty. Actually on Calle Zorrilla 4, by Plaza de Mina (area 05); book ahead.</span></li></ul><div class="local"><h4>🧭 Like a local</h4><p class="note-sm">La Viña is the heart of Carnival and flamenco.</p><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Plaza+T%C3%ADo+de+la+Tiza+C%C3%A1diz">Plaza Tío de la Tiza</a> <span class="note">— small square of neighborhood bars (Bar Pájaro Pinto).</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Casa+Pepe+Calle+de+la+Rosa+28+C%C3%A1diz">Casa Pepe</a> <span class="note">— cheap, long tapas list of seafood stews (atún a la barbateña, garbanzos con langostinos). No reservations, not a tourist bar.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Los+Claveles+Calle+Lubet+8+C%C3%A1diz">Bar Los Claveles</a> <span class="note">— old bar-grocery: wine, chacinas, cheese and jamón at the counter.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taberna+Las+Banderas+Calle+Virgen+de+las+Penas+1+C%C3%A1diz">Las Banderas</a> <span class="note">— lively sherry bar with pickles, ensaladilla and finos. Mixed crowd.</span></li></ul></div>
   </div>
   <div class="card area" id="cad-2">
     <div class="area-head"><span class="area-num mono">02</span><h3>Mercado Central, Plaza Topete &amp; Candelaria</h3></div>
@@ -1206,7 +1279,7 @@ footer{
     <p class="tagline">Spain's oldest covered market (1838) and the plazas around it, at their loudest mid-morning.</p>
     <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=Parador+de+C%C3%A1diz&destination=Mercado+Central+de+Abastos+C%C3%A1diz&travelmode=walking">Walk ~15 min</a></p>
     <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Mercado+Central+de+Abastos+C%C3%A1diz">Mercado Central</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— fish stalls plus bars for fried fish and empanadas.</span></li><li><a class="ext" href="https://torretavira.com/en/">Torre Tavira camera obscura</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— live projection of the city; kids love it (already in your Dec 17 plan).</span></li></ul>
-    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Freidur%C3%ADa+Las+Flores+Plaza+Topete+4+C%C3%A1diz">Freiduría Las Flores</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— stand at the horseshoe bar; cheaper than sitting.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+La+Estrella+Plaza+de+la+Candelaria+C%C3%A1diz">Bar La Estrella</a> <span class="note">— order the ropa vieja, carrillada, or cuttlefish meatballs.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+El+Laurel+C%C3%A1diz">Bar El Laurel</a> <span class="note">— its neighbor; hop between the two.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Royalty+C%C3%A1diz">Café Royalty</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— grand historic café for a merienda.</span></li></ul><h4>🍷 Drinks</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taberna+La+Manzanilla+C%C3%A1diz">Taberna La Manzanilla</a> <span class="note">— old-school sherry tavern near the market.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Freidur%C3%ADa+Las+Flores+Plaza+Topete+4+C%C3%A1diz">Freiduría Las Flores</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— stand at the horseshoe bar; cheaper than sitting.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+La+Estrella+Plaza+de+la+Candelaria+C%C3%A1diz">Bar La Estrella</a> <span class="note">— order the ropa vieja, carrillada, or cuttlefish meatballs.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+El+Laurel+C%C3%A1diz">Bar El Laurel</a> <span class="note">— its neighbor; hop between the two.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Royalty+C%C3%A1diz">Café Royalty</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— grand historic café for a merienda.</span></li></ul><h4>🍷 Drinks</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taberna+La+Manzanilla+C%C3%A1diz">Taberna La Manzanilla</a> <span class="note">— old-school sherry tavern near the market; wines from its own casks, not a place to eat.</span></li></ul><div class="local"><h4>🧭 Like a local</h4><p class="note-sm">Buy at the market, then eat it around the corner.</p><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=El+Carrusel+Calle+Santa+Luc%C3%ADa+7+C%C3%A1diz">El Carrusel</a> <span class="note">— bar that cooks whatever fish you buy at the market stalls.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Mercado+Central+de+Abastos+C%C3%A1diz">Chicharrones at the market</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— Curro’s stall is the one locals name for chicharrones.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=S%C3%A9ptima+Malta+Calle+Fabio+Rufino+2+C%C3%A1diz">Séptima Malta</a> <span class="note">— traditional tapas; try the pata de pulpo a la gaditana.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Gorri%C3%B3n+Wine+Bar+Calle+Fabio+Rufino+6+C%C3%A1diz">Gorrión Wine Bar</a> <span class="note">— Cádiz-province wines with tinned fish and cheese, two doors down.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Brim+Calle+Compa%C3%B1%C3%ADa+3+C%C3%A1diz">Bar Brim</a> <span class="note">— morning coffee at a 1956 café, recently renovated.</span></li></ul></div>
   </div>
   <div class="card area" id="cad-3">
     <div class="area-head"><span class="area-num mono">03</span><h3>El Pópulo &amp; the Cathedral</h3></div>
@@ -1214,7 +1287,7 @@ footer{
     <p class="tagline">The oldest barrio: medieval arches, a Roman theater, and the gold-domed Cathedral.</p>
     <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=Parador+de+C%C3%A1diz&destination=Catedral+de+C%C3%A1diz&travelmode=walking">Walk ~15 min</a></p>
     <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Catedral+de+C%C3%A1diz">Cathedral + east tower</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— climb the ramp for wraparound views.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Teatro+Romano+de+C%C3%A1diz">Roman theater</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— 1st century BCE, built for 10,000 spectators.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Oratorio+de+la+Santa+Cueva+C%C3%A1diz">Oratorio de la Santa Cueva</a> <span class="note">— behind an unmarked door: chapels with Goya paintings.</span></li></ul>
-    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=La+Candela+C%C3%A1diz">La Candela</a> <span class="note">— arty, original tapas on Calle Feduchi.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=La+Candela+C%C3%A1diz">La Candela</a> <span class="note">— arty, original tapas on Calle Feduchi.</span></li></ul><div class="local"><h4>🧭 Like a local</h4><p class="note-sm">Skip the cathedral-square terraces and walk the sea wall instead.</p><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Campo+del+Sur+C%C3%A1diz">Campo del Sur at sunset</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— the pastel seafront wall behind the Cathedral, where waves hit in winter.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Arco+de+la+Rosa+C%C3%A1diz">Arco de la Rosa &amp; Pópulo lanes</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— the old medieval gates; quiet before 10 AM.</span></li></ul></div>
   </div>
   <div class="card area" id="cad-4">
     <div class="area-head"><span class="area-num mono">04</span><h3>Santa María &amp; beyond the walls</h3></div>
@@ -1222,7 +1295,15 @@ footer{
     <p class="tagline">The flamenco barrio, plus the residential seafront most visitors never reach.</p>
     <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=Parador+de+C%C3%A1diz&destination=Pe%C3%B1a+Flamenca+La+Perla+C%C3%A1diz&travelmode=walking">Walk ~20 min</a></p>
     <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Pe%C3%B1a+Flamenca+La+Perla+C%C3%A1diz">Peña La Perla</a> <span class="note">— flamenco club with a couple of shows a week; check what's on.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Playa+de+la+Victoria+C%C3%A1diz">Paseo Marítimo &amp; Playa de la Victoria</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— long city beach and promenade; kids run, adults walk.</span></li></ul>
-    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Paseo+Mar%C3%ADtimo+C%C3%A1diz">Seafront chiringuitos</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— pick whatever's open; winter hours vary.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Paseo+Mar%C3%ADtimo+C%C3%A1diz">Seafront chiringuitos</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— pick whatever's open; winter hours vary.</span></li></ul><div class="local"><h4>🧭 Like a local</h4><p class="note-sm">Santa María is where Cádiz flamenco families live.</p><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taberna+La+Sorpresa+Calle+Arbol%C3%AD+4+C%C3%A1diz">Taberna La Sorpresa</a> <span class="note">— old grocery-style tavern known for almadraba bluefin tuna, salazones and good vermouth. Under €35 a head; book (956 22 12 32).</span></li></ul></div>
+  </div>
+  <div class="card area" id="cad-5">
+    <div class="area-head"><span class="area-num mono">05</span><h3>Plaza de Mina, San Antonio &amp; Mentidero</h3></div>
+    <div class="tags"><span class="tag am">Museum morning</span><span class="tag eve">Wine &amp; tapas</span><span class="tag friends">Adults' night</span></div>
+    <p class="tagline">The leafy plazas just east of the Parador, where Gaditanos do their evening tapeo away from the market crowds.</p>
+    <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=Parador+de+C%C3%A1diz&destination=Plaza+de+Mina+C%C3%A1diz&travelmode=walking">Walk ~10 min</a></p>
+    <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Museo+de+C%C3%A1diz+Plaza+de+Mina">Museo de Cádiz</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— Phoenician stone sarcophagi from Gadir, the city’s 3,000-year story. Check hours.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Plaza+de+San+Antonio+C%C3%A1diz">Plaza de San Antonio</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— big open square; room for kids to run while adults have a glass.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Oratorio+de+San+Felipe+Neri+C%C3%A1diz">Oratorio de San Felipe Neri</a> <span class="note">— where Spain’s 1812 Constitution was declared.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Nono+Calle+Valverde+13+C%C3%A1diz">Bar Nono</a> <span class="note">— cheap home cooking, great fried fish and ensaladilla; recently moved. Reservations essential (679 334 280).</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Ultramarinos+El+Veedor+Calle+Veedor+10+C%C3%A1diz">Ultramarinos El Veedor</a> <span class="note">— old grocery-bar: sherry from the cask, jamón, carne mechada.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Mes%C3%B3n+Cumbres+Mayores+Calle+Zorrilla+4+C%C3%A1diz">Mesón Cumbres Mayores</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— since 1966; berza, carrillada, Iberian grill. ~€30/person, book.</span></li></ul><h4>🍷 Drinks</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=List%C3%A1n+Wine+Tasca+Plaza+San+Antonio+10+C%C3%A1diz">Listán Wine Tasca</a> <span class="note">— 450+ wines, about half from Cádiz province; a good before-dinner stop.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n+Italiano+Calle+San+Jos%C3%A9+11+C%C3%A1diz">Salón Italiano</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— 1940s ice-cream parlour; the topolino is the order.</span></li></ul>
   </div>
   <div class="card area" id="cad-trips">
     <div class="area-head"><span class="area-num mono">→</span><h3>Day trips (car or boat)</h3></div>
@@ -1234,6 +1315,93 @@ footer{
     <h4>From Cádiz (≤ 1 hr)</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Montenmedio+Golf+Vejer+de+la+Frontera">Montenmedio Golf &amp; CC</a> <span class="note">— pines and olive trees outside Vejer; well reviewed. Golf + white town in one day.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Montecastillo+Golf+Jerez">Montecastillo Barceló</a> <span class="note">— Jerez resort course; listed ~€90; hcp 28/36 required.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Sherry+Golf+Jerez">Sherry Golf Jerez</a> <span class="note">— listed €122–126; handicap required.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Costa+Ballena+Ocean+Golf+Club+Rota">Costa Ballena Ocean Golf</a> <span class="note">— 27 holes near Rota; listed ~€90.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Novo+Sancti+Petri+Golf+Chiclana">Novo Sancti Petri</a> <span class="note">— Chiclana, 25–30 min south.</span></li></ul>
     <h4>From Ronda (~1h15 to Sotogrande)</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=La+Reserva+Club+Sotogrande">La Reserva Club Sotogrande</a> <span class="note">— top-rated on one review site; hcp 24/32.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Real+Club+de+Golf+Sotogrande">Real Club de Golf Sotogrande</a> <span class="note">— 1964 classic, but one guide lists no club hire, so ask first.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Real+Club+Valderrama">Valderrama</a> <span class="note">— Spain's #1; access listed as restricted and fees are steep. A bucket-list check, not a plan.</span></li></ul>
     <p class="note-sm">Typical Cádiz-area rates per one guide: green fee €50–120, club rental €15–30, buggy €25–45.</p>
+  </div>
+
+  <div class="guide-divider" id="cad-dishes"><span class="star sm"></span> What to order in Cádiz</div>
+  <p class="lede" style="margin-bottom:10px">A visual guide to the Cádiz table: fried fish, bluefin tuna, cured pork and dry sherry. Capitals show the stressed syllable; Gaditanos drop most final "s" and "d" sounds, so Cádiz sounds like "KAH-dee".</p>
+  <div class="dish-grid">
+    <div class="card dish">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tortillita%20de%20camarones.jpg?width=640" alt="Tortillitas de camarones" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+      <div class="dish-body">
+        <h3>Tortillitas de Camarones</h3>
+        <p class="en">Crispy shrimp fritters</p>
+        <span class="say" title="How to say it">🗣 tor-tee-YEE-tahs deh kah-mah-ROH-nehs</span>
+        <p>Lacy, paper-thin fritters of chickpea flour, onion, parsley and tiny whole bay shrimp, fried until they shatter. The signature bite of the Cádiz coast.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=El+Faro+de+C%C3%A1diz+Calle+San+F%C3%A9lix+15">El Faro</a>, <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Casa+Balbino+Plaza+del+Cabildo+Sanl%C3%BAcar">Casa Balbino (Sanlúcar)</a></p>
+      </div>
+      <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Tortillita%20de%20camarones.jpg">Wikimedia Commons</a> (free license, see file page)</p>
+    </div>
+    <div class="card dish">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Caz%C3%B3n%20en%20adobo%20(Tapas).JPG?width=640" alt="Cazón en adobo" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+      <div class="dish-body">
+        <h3>Cazón en Adobo</h3>
+        <p class="en">Marinated fried dogfish</p>
+        <span class="say" title="How to say it">🗣 kah-SOHN ehn ah-DOH-boh</span>
+        <p>Chunks of dogfish (a small shark) marinated overnight in vinegar, cumin, oregano, paprika and garlic, then floured and fried. Tangy, firm, and a staple of every freiduría.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Freidur%C3%ADa+Las+Flores+Plaza+Topete+4+C%C3%A1diz">Freiduría Las Flores</a></p>
+      </div>
+      <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Caz%C3%B3n%20en%20adobo%20(Tapas).JPG">Wikimedia Commons</a> (free license, see file page)</p>
+    </div>
+    <div class="card dish">
+      <div class="dish-body">
+        <h3>Chicharrones de Cádiz</h3>
+        <p class="en">Pressed, spiced pork belly</p>
+        <span class="say" title="How to say it">🗣 chee-chah-RROH-nehs deh KAH-dee</span>
+        <p>Not crunchy rinds: here it means thin slices of slow-cooked, pressed pork belly seasoned with salt, cumin and lemon, served cold. The classic is a paper-wrapped tapa with manzanilla.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taberna+Casa+Manteca+C%C3%A1diz">Casa Manteca</a>, <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Mercado+Central+de+Abastos+C%C3%A1diz">Mercado Central</a></p>
+      </div>
+    </div>
+    <div class="card dish">
+      <div class="dish-body">
+        <h3>Papas Aliñás</h3>
+        <p class="en">Dressed potato salad</p>
+        <span class="say" title="How to say it">🗣 PAH-pahs ah-leen-YAHS</span>
+        <p>Boiled potatoes dressed with sherry vinegar, olive oil, spring onion and parsley, often topped with tuna or melva. A cold tapa on almost every Cádiz bar menu.</p>
+      </div>
+    </div>
+    <div class="card dish">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tapa%20de%20Mojama%20de%20at%C3%BAn.jpg?width=640" alt="Tapa de mojama de atún" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+      <div class="dish-body">
+        <h3>Atún de Almadraba &amp; Mojama</h3>
+        <p class="en">Bluefin tuna &amp; salt-cured tuna</p>
+        <span class="say" title="How to say it">🗣 ah-TOON deh ahl-mah-DRAH-bah · moh-HAH-mah</span>
+        <p>Bluefin caught in the ancient almadraba trap nets off Barbate and Zahara, served as tartar, tataki or encebollado (stewed with onions). Mojama is the dark, salt-cured loin, sliced thin with almonds and oil.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taberna+La+Sorpresa+Calle+Arbol%C3%AD+4+C%C3%A1diz">Taberna La Sorpresa</a></p>
+      </div>
+      <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Tapa%20de%20Mojama%20de%20at%C3%BAn.jpg">Wikimedia Commons</a> (free license, see file page)</p>
+    </div>
+    <div class="card dish">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Huevas_de_Erizo.jpg?width=640" alt="Sea urchin roe in the shell" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+      <div class="dish-body">
+        <h3>Erizos de Mar</h3>
+        <p class="en">Sea urchins</p>
+        <span class="say" title="How to say it">🗣 eh-REE-sohs deh mahr</span>
+        <p>A winter treat (roughly November to March): halved raw urchins eaten with a spoon or a hunk of bread, tasting of the sea. Look for them at the market and at La Viña bars around La Caleta.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Mercado+Central+de+Abastos+C%C3%A1diz">Mercado Central</a></p>
+      </div>
+      <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Huevas_de_Erizo.jpg">Wikimedia Commons</a> (free license, see file page)</p>
+    </div>
+    <div class="card dish">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Copa%20y%20botella%20de%20Manzanilla.jpg?width=640" alt="A glass and bottle of manzanilla" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+      <div class="dish-body">
+        <h3>Manzanilla &amp; Fino</h3>
+        <p class="en">Dry sherry from the Cádiz triangle</p>
+        <span class="say" title="How to say it">🗣 mahn-sah-NEE-yah · FEE-noh</span>
+        <p>Bone-dry, salty white sherry: manzanilla is aged by the sea in Sanlúcar, fino inland in Jerez and El Puerto. Drink it chilled with fried fish and chicharrones, not as dessert wine.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taberna+La+Manzanilla+C%C3%A1diz">Taberna La Manzanilla</a>, <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Ultramarinos+El+Veedor+Calle+Veedor+10+C%C3%A1diz">El Veedor</a></p>
+      </div>
+      <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Copa%20y%20botella%20de%20Manzanilla.jpg">Wikimedia Commons</a> (free license, see file page)</p>
+    </div>
+    <div class="card dish">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pan%20de%20c%C3%A1diz-2009.jpg?width=640" alt="Pan de Cádiz" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+      <div class="dish-body">
+        <h3>Pan de Cádiz</h3>
+        <p class="en">Christmas marzipan loaf</p>
+        <span class="say" title="How to say it">🗣 pahn deh KAH-dee</span>
+        <p>A December-only sweet: a loaf of marzipan layered with sweet potato and candied fruit, browned on top. You’re here right in season; most pastry shops sell it by the slice or whole.</p>
+      </div>
+      <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Pan%20de%20c%C3%A1diz-2009.jpg">Wikimedia Commons</a> (free license, see file page)</p>
+    </div>
   </div>
 
   <div class="travel"><span class="mode">Next → Ronda, Dec 20</span><span class="dur">Rental car (already with you) · 3.5–4h driving · 6–7h with scenic stops</span></div>
