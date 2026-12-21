@@ -511,6 +511,23 @@ ul.spots .note{color:var(--ink-soft);font-size:.9rem}
 .cad-map .sea{fill:#D6EAF0}
 .cad-map .land{fill:var(--plaster);stroke:#B8AFA0;stroke-width:1.5}
 .cad-map .seat{fill:#4F8FA6;font-family:'Karla',sans-serif;font-style:italic;font-size:12px;letter-spacing:.08em}
+.ron-map .zone{fill:var(--ronda-wash);stroke:var(--ronda)}
+.ron-map a:hover .zone,.ron-map a:focus .zone{fill:#E8D2C8}
+.ron-map .num{fill:var(--ronda)}
+.ron-map .walk{fill:var(--ronda)}
+.ron-map .bg{fill:var(--plaster)}
+.ron-map .valley{fill:#E4E8D8;stroke:none}
+.ron-map .cliff{fill:none;stroke:#8C7B66;stroke-width:2;stroke-dasharray:2 4}
+.ron-map .gorge{fill:none;stroke:#6E5A48;stroke-width:16;stroke-linecap:round;opacity:.75}
+.ron-map .gorget{fill:#6E5A48;font-family:'Karla',sans-serif;font-style:italic;font-size:12px;letter-spacing:.08em}
+.gra-map .zone{fill:var(--granada-wash);stroke:var(--granada)}
+.gra-map a:hover .zone,.gra-map a:focus .zone{fill:#F0CCD1}
+.gra-map .num{fill:var(--granada)}
+.gra-map .walk{fill:var(--granada)}
+.gra-map .bg{fill:var(--plaster)}
+.gra-map .hill{fill:#E6E2D2;stroke:none}
+.gra-map .river{stroke-width:12}
+.gra-map .covered{fill:none;stroke:#A9CFDB;stroke-width:4;stroke-dasharray:3 5}
 .sev-map-note{font-size:.82rem;color:var(--ink-soft);text-align:center;margin:6px 0 0}
 .dish-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
 .dish{padding:0;overflow:hidden;display:flex;flex-direction:column}
@@ -1480,16 +1497,87 @@ footer{
   </div>
 
   
+  <div class="guide-divider" id="ron-map"><span class="star sm"></span> Ronda neighborhood map</div>
+  <div class="card sev-map-wrap">
+    <svg class="sev-map ron-map" viewBox="0 0 600 640" role="img" aria-label="Simplified map of the five Ronda areas in the guide below: the Mercadillo with the hotel north of the gorge, La Ciudad and San Francisco to the south, and the valley below the bridge to the west">
+      <rect class="bg" x="0" y="0" width="600" height="640" rx="8"/>
+      <path class="valley" d="M0 0 L175 0 Q190 160 180 300 Q175 470 200 640 L0 640Z"/>
+      <path class="cliff" d="M178 40 Q192 170 182 300 Q176 460 200 620"/>
+      <text class="lm" x="575" y="28" text-anchor="end">N ↑</text>
+      <text class="seat gorget" x="20" y="560">VALLEY</text>
+      <path class="gorge" d="M585 345 C520 330 470 330 420 322 S320 312 260 314 S200 318 185 318 S120 330 40 300"/>
+      <text class="gorget" x="585" y="300" text-anchor="end">EL TAJO GORGE</text>
+      <line class="bridge" x1="300" y1="296" x2="300" y2="334"/>
+      <a href="#ron-1" aria-label="01 Mercadillo and Alameda del Tajo"><path class="zone" d="M195 120 Q260 108 330 120 Q345 200 330 280 Q260 292 200 282 Q188 200 195 120Z"/>
+        <circle class="num" cx="262" cy="150" r="13"/><text class="numt" x="262" y="154" text-anchor="middle">01</text>
+        <text class="lbl" x="262" y="180" text-anchor="middle">Mercadillo</text>
+        <text class="sub" x="262" y="196" text-anchor="middle">Alameda · bullring</text>
+        <text class="walk" x="262" y="211" text-anchor="middle">★ your doorstep</text></a>
+      <a href="#ron-5" aria-label="05 Plaza del Socorro"><path class="zone" d="M350 115 Q440 105 530 125 Q545 200 530 280 Q440 295 355 282 Q338 200 350 115Z"/>
+        <circle class="num" cx="440" cy="150" r="13"/><text class="numt" x="440" y="154" text-anchor="middle">05</text>
+        <text class="lbl" x="440" y="180" text-anchor="middle">Plaza del Socorro</text>
+        <text class="sub" x="440" y="196" text-anchor="middle">Locals' tapas streets</text>
+        <text class="walk" x="440" y="211" text-anchor="middle">🚶 ~10 min</text></a>
+      <a href="#ron-2" aria-label="02 La Ciudad old town"><path class="zone" d="M215 350 Q330 338 470 352 Q485 410 470 465 Q330 480 225 466 Q205 410 215 350Z"/>
+        <circle class="num" cx="340" cy="378" r="13"/><text class="numt" x="340" y="382" text-anchor="middle">02</text>
+        <text class="lbl" x="340" y="408" text-anchor="middle">La Ciudad</text>
+        <text class="sub" x="340" y="424" text-anchor="middle">Old town · palaces</text>
+        <text class="walk" x="340" y="439" text-anchor="middle">🚶 ~12 min</text></a>
+      <a href="#ron-3" aria-label="03 Barrio San Francisco"><path class="zone" d="M250 505 Q350 492 450 505 Q462 550 450 595 Q350 608 258 595 Q240 550 250 505Z"/>
+        <circle class="num" cx="350" cy="528" r="13"/><text class="numt" x="350" y="532" text-anchor="middle">03</text>
+        <text class="lbl" x="350" y="557" text-anchor="middle">San Francisco</text>
+        <text class="sub" x="350" y="572" text-anchor="middle">Barrio plaza · tapas</text>
+        <text class="walk" x="350" y="586" text-anchor="middle">🚶 ~20 min</text></a>
+      <a href="#ron-4" aria-label="04 The gorge below the bridge"><path class="zone" d="M25 345 Q95 335 165 348 Q175 400 165 450 Q95 462 30 450 Q15 400 25 345Z"/>
+        <circle class="num" cx="95" cy="368" r="13"/><text class="numt" x="95" y="372" text-anchor="middle">04</text>
+        <text class="lbl" x="95" y="398" text-anchor="middle">Below the bridge</text>
+        <text class="sub" x="95" y="414" text-anchor="middle">Camino de los Molinos</text>
+        <text class="walk" x="95" y="429" text-anchor="middle">🚶 ~25 min, steep</text></a>
+      <g aria-hidden="true">
+        <circle class="hotel" cx="215" cy="78" r="8"/><text class="hotelt" x="230" y="82">Reina Victoria</text>
+        <text class="lm" x="312" y="300">Puente Nuevo</text>
+        <circle class="dot" cx="315" cy="258" r="3.5"/><text class="lm" x="300" y="252" text-anchor="end">Bullring</text>
+        <circle class="dot" cx="490" cy="330" r="3.5"/><text class="lm" x="490" y="318" text-anchor="middle">Arab baths</text>
+        <circle class="dot" cx="345" cy="488" r="3.5"/><text class="lm" x="352" y="492">Puerta de Almocábar</text>
+        <text class="lm" x="20" y="250">↙ cliffs drop ~100 m</text>
+      </g>
+    </svg>
+    <p class="sev-map-note">Simplified sketch, not to scale. Tap an area to jump to it below, or open the <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Catalonia+Reina+Victoria+Ronda">real map from the hotel</a>.</p>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Book ahead in Ronda</h3>
+      <ul>
+        <li><a class="ext" href="https://www.tragata.com">Tragatá</a> — booked ✓ Tue Dec 22, 8 PM (<span class="mono">952 877 209</span>)</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Pedro+Romero+Calle+Virgen+de+la+Paz+Ronda">Pedro Romero</a> — classic family restaurant opposite the bullring; rabo de toro</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Casa+Mar%C3%ADa+Ronda">Casa María</a> — traditional, small; call ahead</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+El+Convento+Calle+San+Francisco+140+Ronda">Bar El Convento</a> — the toy-train bar; book for 7</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Kutral+Ronda">Kutral</a> — Argentine grill out on the industrial estate (taxi); locals' steak pick, book</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Walk-in only</h3>
+      <ul>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taberna+El+Almac%C3%A9n+Calle+Virgen+de+los+Remedios+7+Ronda">Taberna El Almacén</a> — busy with locals; go at opening (<span class="mono">951 48 98 18</span>)</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Faustino+Calle+Santa+Cecilia+4+Ronda">Bar Faustino</a> — cheap, loud, family-run tapas bar (<span class="mono">952 190 307</span>)</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=El+Lechuguita+Calle+Virgen+de+los+Remedios+35+Ronda">El Lechuguita</a> — tick-the-paper-menu tapas, standing room</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bodega+San+Francisco+Ronda">Bodega San Francisco</a> — barrio plaza tables, good with the 4-year-old</li>
+      </ul>
+      <p style="color:var(--ink-soft);font-size:.9rem">Monday is the big closing day: Faustino is listed closed Mon, El Almacén closed Sun–Mon (both from listings, not confirmed for December). Call before you walk over.</p>
+    </div>
+  </div>
+
   <div class="guide-divider"><span class="star sm"></span> Explore Ronda by area <span class="chip core">Full group</span></div>
   <p class="lede" style="margin-bottom:10px">Built around La Melonera (Mon Dec 21, 12:30), Setenil + Tragatá (Tue Dec 22), and the car being with you. Tap any name for Google Maps. 🧒 = kid-friendly · 🧭 = local picks.</p>
-  <nav class="area-jump"><a href="#ron-1">01 Mercadillo</a><a href="#ron-2">02 La Ciudad</a><a href="#ron-3">03 San Francisco</a><a href="#ron-4">04 The gorge</a><a href="#ron-trips">Nearby</a></nav>
+  <nav class="area-jump"><a href="#ron-1">01 Mercadillo</a><a href="#ron-2">02 La Ciudad</a><a href="#ron-3">03 San Francisco</a><a href="#ron-4">04 The gorge</a><a href="#ron-5">05 Socorro</a><a href="#ron-trips">Nearby</a><a href="#ron-dishes">🍽 What to order</a></nav>
   <div class="card area" id="ron-1">
     <div class="area-head"><span class="area-num mono">01</span><h3>El Mercadillo &amp; Alameda del Tajo — hotel side</h3></div>
     <div class="tags"><span class="tag pm">Sunset</span><span class="tag eve">Dinner</span><span class="tag kidtag">Kid-easy</span></div>
     <p class="tagline">The 'new' town on your side of the bridge: cliff-edge gardens, the bullring, and dinner.</p>
     <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=Catalonia+Reina+Victoria+Ronda&destination=Alameda+del+Tajo+Ronda&travelmode=walking">You're here</a></p>
     <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Alameda+del+Tajo+Ronda">Alameda del Tajo + Mirador</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— cliff-edge park and balconies; sunset.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Plaza+de+Toros+de+Ronda">Real Maestranza bullring</a> <span class="note">— one of Spain's oldest bullrings, with a museum.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Carrera+Espinel+Ronda">Calle La Bola</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— the pedestrian shopping street.</span></li></ul>
-    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.tragata.com">Tragatá — Tue Dec 22, 8 PM</a> <span class="note">— booked; the casual spot from Bardal's Michelin-starred chef.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Bardal+Ronda">Bardal</a> <span class="note">— 2 Michelin stars (Benito Gómez), an adults' splurge.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Casa+Mar%C3%ADa+Ronda">Casa María</a> <span class="note">— traditional, in your Dec 20 plan.</span></li></ul><h4>🍷 Drinks</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Museo+del+Vino+Ronda+Calle+Gonz%C3%A1lez+Campos+2">La Sangre de Ronda wine museum</a> <span class="note">— in-town bodega with a wine museum and tastings.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.tragata.com">Tragatá — Tue Dec 22, 8 PM</a> <span class="note">— booked; the casual spot from Bardal's Michelin-starred chef.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Bardal+Ronda">Bardal</a> <span class="note">— 2 Michelin stars (Benito Gómez), an adults' splurge.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Casa+Mar%C3%ADa+Ronda">Casa María</a> <span class="note">— traditional, in your Dec 20 plan.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Pedro+Romero+Calle+Virgen+de+la+Paz+Ronda">Pedro Romero</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— opposite the bullring, run by the same family for three generations and full of bullfighting memorabilia. Rabo de toro and carrillada are the reason to go. Touristy location, old-school cooking.</span></li></ul><h4>🍷 Drinks</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Museo+del+Vino+Ronda+Calle+Gonz%C3%A1lez+Campos+2">La Sangre de Ronda wine museum</a> <span class="note">— in-town bodega with a wine museum and tastings.</span></li></ul><div class="local"><h4>🧭 Like a local</h4><p class="note-sm">Step one street back from the bridge and prices drop.</p><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Casa+Mateos+Calle+Jerez+6+Ronda">Casa Mateos</a> <span class="note">— family bodega since 1969 on Calle Jerez: papas aliñás with mackerel, kid-goat skewer, Iberian flamenquín. Bardal’s chef names it as a favorite (2020 list; call first, 670 67 97 62).</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Jardines+de+Cuenca+Ronda">Jardines de Cuenca</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— small terraced gardens on the cliff edge with a side-on view of the Puente Nuevo; fewer people than the bridge itself.</span></li></ul></div>
   </div>
   <div class="card area" id="ron-2">
     <div class="area-head"><span class="area-num mono">02</span><h3>La Ciudad — the old town</h3></div>
@@ -1497,7 +1585,7 @@ footer{
     <p class="tagline">Across the Puente Nuevo: Moorish palaces, a water mine cut into the cliff, and the old bridges.</p>
     <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=Catalonia+Reina+Victoria+Ronda&destination=Puente+Nuevo+Ronda&travelmode=walking">Walk ~12 min</a></p>
     <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Puente+Nuevo+Ronda">Puente Nuevo</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— the bridge plus a small interpretation center inside it.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Casa+del+Rey+Moro+Ronda">Casa del Rey Moro &amp; La Mina</a> <span class="note">— gardens, then almost 200 rock-cut steps down to a water mine. Steep; adults only, or carry.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Palacio+de+Mondrag%C3%B3n+Ronda">Palacio de Mondragón</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— Moorish palace and gardens (in your plan).</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Ba%C3%B1os+%C3%81rabes+Ronda">Baños Árabes + Puente Viejo</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— well-preserved Arab baths below the old town.</span></li></ul>
-    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Plaza+Duquesa+de+Parcent+Ronda">Plaza Duquesa de Parcent cafés</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— quiet old-town square for coffee.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Plaza+Duquesa+de+Parcent+Ronda">Plaza Duquesa de Parcent cafés</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— quiet old-town square for coffee.</span></li></ul><div class="local"><h4>🧭 Like a local</h4><p class="note-sm">Most visitors stop at the bridge. Keep walking.</p><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Mirador+de+Aldehuela+Ronda">Mirador de Aldehuela</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— the balcony on Plaza María Auxiliadora looking straight down at the Puente Nuevo and out over the valley.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Arco+de+Felipe+V+Ronda">Arco de Felipe V → Puente Viejo</a> <span class="note">— cobbled lane down to the old bridge and the Arab baths. Short but steep, so stroller-unfriendly.</span></li></ul></div>
   </div>
   <div class="card area" id="ron-3">
     <div class="area-head"><span class="area-num mono">03</span><h3>Barrio San Francisco</h3></div>
@@ -1505,7 +1593,7 @@ footer{
     <p class="tagline">Past the old town's southern gate, where Ronda locals actually go.</p>
     <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=Catalonia+Reina+Victoria+Ronda&destination=Barrio+de+San+Francisco+Ronda&travelmode=walking">Walk ~20 min</a></p>
     <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Barrio+de+San+Francisco+Ronda">Plaza under the plane trees</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— plenty of space for kids while adults have a beer.</span></li></ul>
-    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bodega+San+Francisco+Ronda">Bodega San Francisco</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— tapas in the square with locals; no reservation needed.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+El+Convento+Calle+San+Francisco+140+Ronda">Bar El Convento</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— a toy train circles above the diners' heads. Book.</span></li></ul><div class="local"><h4>🧭 Like a local</h4><p class="note-sm">Take home the town sweet.</p><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Yemas+del+Tajo+Ronda">Yemas del Tajo</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— egg-yolk sweets from a local pastry shop.</span></li></ul></div>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bodega+San+Francisco+Ronda">Bodega San Francisco</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— tapas in the square with locals; no reservation needed.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+El+Convento+Calle+San+Francisco+140+Ronda">Bar El Convento</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— a toy train circles above the diners' heads. Book.</span></li></ul><div class="local"><h4>🧭 Like a local</h4><p class="note-sm">Take home the town sweet.</p><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Yemas+del+Tajo+Ronda">Yemas del Tajo</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— egg-yolk sweets from a local pastry shop.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+La+Plaza+Barrio+San+Francisco+Ronda">Bar La Plaza</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— cheapest tapas in town (from about €1.70 per a 2025 Olive Press review), slow-cooked rabo de toro, ensaladilla.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Barrafina+Ronda+Almoc%C3%A1bar">Barrafina</a> <span class="note">— by the Almocábar gate; run by a former ham-carving champion. Ham, Grazalema goat cheese.</span></li></ul></div>
   </div>
   <div class="card area" id="ron-4">
     <div class="area-head"><span class="area-num mono">04</span><h3>The gorge — below the bridge</h3></div>
@@ -1513,11 +1601,98 @@ footer{
     <p class="tagline">Walk down to see the Puente Nuevo from the bottom, then taste wine in a 16th-century convent in the gorge.</p>
     <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=Catalonia+Reina+Victoria+Ronda&destination=Camino+de+los+Molinos+Ronda&travelmode=walking">Walk ~25 min (steep)</a></p>
     <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Camino+de+los+Molinos+Ronda">Camino de los Molinos</a> <span class="note">— the postcard view from below; use the carrier.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bodega+Descalzos+Viejos+Ronda">Descalzos Viejos winery</a> <span class="note">— barrels in a restored convent chapel with frescoes, walkable from town; small pre-booked groups only.</span></li></ul>
-    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Plaza+de+Espa%C3%B1a+Ronda">Back up top</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— lunch on the Mercadillo side.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Plaza+de+Espa%C3%B1a+Ronda">Back up top</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— lunch on the Mercadillo side.</span></li></ul><div class="local"><h4>🧭 Like a local</h4><p class="note-sm">Go in the morning, when the sun lights the bridge from the east.</p><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Plaza+de+Mar%C3%ADa+Auxiliadora+Ronda">Start at Plaza María Auxiliadora</a> <span class="note">— the dirt path down to the old mills leaves from here; locals walk it early, before the tour groups.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bodega+Descalzos+Viejos+Ronda">Descalzos Viejos</a> <span class="note">— ask about their Ronda reds if you liked La Melonera; same mountain subzone, different style. Email ahead.</span></li></ul></div>
+  </div>
+  <div class="card area" id="ron-5">
+    <div class="area-head"><span class="area-num mono">05</span><h3>Plaza del Socorro &amp; Carmen Abela — the locals' tapas grid</h3></div>
+    <div class="tags"><span class="tag pm">Lunch</span><span class="tag eve">Tapas crawl</span><span class="tag friends">Adults' night</span></div>
+    <p class="tagline">The center of the Mercadillo, 10 minutes from the hotel and away from the bridge crowds. This is where Rondeños go out, especially Calle Virgen de los Remedios.</p>
+    <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=Catalonia+Reina+Victoria+Ronda&destination=Plaza+del+Socorro+Ronda&travelmode=walking">Walk ~10 min</a></p>
+    <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Plaza+del+Socorro+Ronda">Plaza del Socorro</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— the town’s living room, with room for the kids to run.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Carrera+Espinel+Ronda">Calle La Bola (Carrera Espinel)</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— the pedestrian shopping street joins the plaza; good for an evening paseo.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taberna+El+Almac%C3%A9n+Calle+Virgen+de+los+Remedios+7+Ronda">Taberna El Almacén</a> <span class="note">— chef-run, keenly priced, busy with locals: soups and stews, carrillada, octopus, the mollete de Benaoján. Listed Tue–Sat 12–4 and 8–11, closed Sun–Mon (not confirmed for December).</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=El+Lechuguita+Calle+Virgen+de+los+Remedios+35+Ronda">El Lechuguita</a> <span class="note">— tick 50+ tapas on a paper menu; the namesake fried fish with lettuce, pringá. Cheap and fast. No bookings.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Faustino+Calle+Santa+Cecilia+4+Ronda">Bar Faustino</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— family-run, mixed local/visitor crowd, serranito and setas; staff speak Spanish only. Closed Mon.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Mi+Manuela+Plaza+Carmen+Abela+Ronda">Mi Manuela</a> <span class="note">— young local couple, daily specials and rice dishes, good wine list (Olive Press, 2025).</span></li></ul>
+    <h4>🍷 Drinks</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Entre+Vinos+Ronda">Entre Vinos</a> <span class="note">— 100+ Ronda wines, a dozen by the glass; the before-dinner stop if you want more local wine after La Melonera.</span></li></ul>
   </div>
   <div class="card area" id="ron-trips">
     <div class="area-head"><span class="area-num mono">→</span><h3>Nearby (car)</h3></div>
     <p class="tagline">Your booked anchors sit outside town; here's what pairs with them.</p><h4>Already planned</h4><ul class="spots"><li><a class="ext" href="https://lamelonera.com/">La Melonera — Mon Dec 21, 12:30</a> <span class="note">— booked ✓ winery experience.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Setenil+de+las+Bodegas">Setenil de las Bodegas — Tue Dec 22</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— houses built under the rock overhangs (in your plan).</span></li></ul><h4>Add-ons</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Acinipo+Ronda+la+Vieja">Acinipo (Ronda la Vieja)</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— Roman city ruins on a plateau near the Ronda wineries; check winter opening.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Cueva+de+la+Pileta+Benaoj%C3%A1n">Cueva de la Pileta</a> <span class="note">— Paleolithic cave paintings, ~20 km; guided by lamp, booked by phone (+34 677 610 500, 10–1). Steep climb in; ask about the minimum age.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=La+Reserva+Club+Sotogrande">Golf at Sotogrande</a> <span class="note">— ~1h15; see the ⛳ card on the Cádiz page.</span></li></ul>
+  </div>
+
+  <div class="guide-divider" id="ron-dishes"><span class="star sm"></span> What to order in Ronda</div>
+  <p class="lede" style="margin-bottom:10px">Mountain food: slow stews, game, kid goat and pork, plus Ronda's own wines. Heavier than the coast, and perfect for December. Capitals show the stressed syllable.</p>
+  <div class="dish-grid">
+    <div class="card dish">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rabo%20de%20toro-Estofado%20%2801%29.JPG?width=640" alt="Rabo de toro stew" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+      <div class="dish-body">
+        <h3>Rabo de Toro</h3>
+        <p class="en">Braised oxtail</p>
+        <span class="say" title="How to say it">🗣 RAH-boh deh TOH-roh</span>
+        <p>Oxtail stewed for hours in red wine with onion, carrot and spices until it falls off the bone. Ronda is the home of modern bullfighting, and this is its signature dish.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Pedro+Romero+Calle+Virgen+de+la+Paz+Ronda">Pedro Romero</a>, <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+La+Plaza+Barrio+San+Francisco+Ronda">Bar La Plaza</a></p>
+      </div>
+      <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Rabo%20de%20toro-Estofado%20%2801%29.JPG">Wikimedia Commons</a> (free license, see file page)</p>
+    </div>
+    <div class="card dish">
+      <div class="dish-body">
+        <h3>Carrillada</h3>
+        <p class="en">Braised pork or beef cheeks</p>
+        <span class="say" title="How to say it">🗣 kah-rree-YAH-dah</span>
+        <p>Cheeks cooked down in wine until spoon-soft, usually with fried potatoes. A safe order for anyone unsure about offal.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Pedro+Romero+Calle+Virgen+de+la+Paz+Ronda">Pedro Romero</a>, <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taberna+El+Almac%C3%A9n+Calle+Virgen+de+los+Remedios+7+Ronda">El Almacén</a></p>
+      </div>
+    </div>
+    <div class="card dish">
+      <div class="dish-body">
+        <h3>Migas Rondeñas</h3>
+        <p class="en">Fried breadcrumbs</p>
+        <span class="say" title="How to say it">🗣 MEE-gahs rohn-DEH-nyahs</span>
+        <p>Day-old bread soaked overnight, then slow-fried in olive oil with garlic, chorizo and pancetta. A shepherd’s dish, eaten in cold weather.</p>
+      </div>
+    </div>
+    <div class="card dish">
+      <div class="dish-body">
+        <h3>Chivo Asado</h3>
+        <p class="en">Roast kid goat</p>
+        <span class="say" title="How to say it">🗣 CHEE-boh ah-SAH-doh</span>
+        <p>Young goat from the Serranía, roasted or done al ajillo (with garlic). On tapas menus as a small skewer.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Casa+Mateos+Calle+Jerez+6+Ronda">Casa Mateos</a></p>
+      </div>
+    </div>
+    <div class="card dish">
+      <div class="dish-body">
+        <h3>Sopa de Judías con Morcilla</h3>
+        <p class="en">Bean soup with blood sausage</p>
+        <span class="say" title="How to say it">🗣 HOO-dee-ahs kohn mor-THEE-yah</span>
+        <p>White beans with chorizo, ham and morcilla. The kind of starter Ronda grandmothers make, and a good lunch before a winery visit.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Pedro+Romero+Calle+Virgen+de+la+Paz+Ronda">Pedro Romero</a></p>
+      </div>
+    </div>
+    <div class="card dish">
+      <div class="dish-body">
+        <h3>Mollete de Benaoján</h3>
+        <p class="en">Ham and blue-cheese roll</p>
+        <span class="say" title="How to say it">🗣 moh-YEH-teh deh beh-nah-oh-HAHN</span>
+        <p>A soft Andalusian bread roll with Iberian ham and blue cheese. Benaoján is the pork village just down the valley.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Taberna+El+Almac%C3%A9n+Calle+Virgen+de+los+Remedios+7+Ronda">El Almacén</a></p>
+      </div>
+    </div>
+    <div class="card dish">
+      <div class="dish-body">
+        <h3>Vino de la Serranía de Ronda</h3>
+        <p class="en">Ronda mountain wine</p>
+        <span class="say" title="How to say it">🗣 seh-rrah-NEE-ah deh ROHN-dah</span>
+        <p>Ronda’s high vineyards are a subzone of the Sierras de Málaga DO, mostly reds. You tasted it at La Melonera; Entre Vinos pours a dozen more by the glass.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Entre+Vinos+Ronda">Entre Vinos</a></p>
+      </div>
+    </div>
+    <div class="card dish">
+      <div class="dish-body">
+        <h3>Yemas del Tajo</h3>
+        <p class="en">Egg-yolk sweets</p>
+        <span class="say" title="How to say it">🗣 YEH-mahs del TAH-hoh</span>
+        <p>Little sugared balls of cured egg yolk, a convent-style sweet named after the gorge. Easy to carry home.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Yemas+del+Tajo+Ronda">Yemas del Tajo</a></p>
+      </div>
+    </div>
   </div>
 
   <div class="travel"><span class="mode">Next → Granada, Dec 23</span><span class="dur">Rental car · ~2h · drop off in Granada Dec 24</span> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=Ronda,Spain&destination=Granada,Spain&waypoints=Antequera+Dolmens+Site,Antequera,Spain&travelmode=driving">Route on Google Maps →</a></div>
@@ -1603,16 +1778,86 @@ footer{
   </div>
 
   
+  <div class="guide-divider" id="gra-map"><span class="star sm"></span> Granada neighborhood map</div>
+  <div class="card sev-map-wrap">
+    <svg class="sev-map gra-map" viewBox="0 0 600 640" role="img" aria-label="Simplified map of the five Granada areas in the guide below: Centro with the hotel, Realejo to the southeast, the Alhambra hill to the east, and the Albaicín and Sacromonte north of the Darro">
+      <rect class="bg" x="0" y="0" width="600" height="640" rx="8"/>
+      <path class="hill" d="M360 230 Q470 200 590 215 L590 420 Q480 420 380 395 Q340 310 360 230Z"/>
+      <text class="lm" x="575" y="28" text-anchor="end">N ↑</text>
+      <path class="river" d="M600 190 C540 200 470 215 420 240 S350 280 315 300"/>
+      <path class="covered" d="M315 300 C290 340 270 420 260 470"/>
+      <text class="rivert" x="500" y="196" text-anchor="middle">RÍO DARRO</text>
+      <a href="#gra-3" aria-label="03 Albaicín"><path class="zone" d="M190 70 Q300 55 400 75 Q420 150 395 215 Q300 235 200 220 Q175 150 190 70Z"/>
+        <circle class="num" cx="295" cy="100" r="13"/><text class="numt" x="295" y="104" text-anchor="middle">03</text>
+        <text class="lbl" x="295" y="130" text-anchor="middle">Albaicín</text>
+        <text class="sub" x="295" y="146" text-anchor="middle">San Nicolás · Plaza Larga</text>
+        <text class="walk" x="295" y="161" text-anchor="middle">🚕 taxi up, walk down</text></a>
+      <a href="#gra-4" aria-label="04 Sacromonte"><path class="zone" d="M425 50 Q505 40 580 55 Q590 105 578 160 Q505 172 432 160 Q415 105 425 50Z"/>
+        <circle class="num" cx="502" cy="78" r="13"/><text class="numt" x="502" y="82" text-anchor="middle">04</text>
+        <text class="lbl" x="502" y="106" text-anchor="middle">Sacromonte</text>
+        <text class="sub" x="502" y="122" text-anchor="middle">Caves · flamenco</text>
+        <text class="walk" x="502" y="137" text-anchor="middle">🚕 ~10 min</text></a>
+      <a href="#gra-2" aria-label="02 The Alhambra hill"><path class="zone" d="M390 260 Q480 238 575 250 Q585 320 570 385 Q480 398 400 380 Q378 320 390 260Z"/>
+        <circle class="num" cx="482" cy="282" r="13"/><text class="numt" x="482" y="286" text-anchor="middle">02</text>
+        <text class="lbl" x="482" y="312" text-anchor="middle">Alhambra</text>
+        <text class="sub" x="482" y="328" text-anchor="middle">Thu Dec 24 · booked</text>
+        <text class="walk" x="482" y="343" text-anchor="middle">🚕 taxi or minibus up</text></a>
+      <a href="#gra-1" aria-label="01 Centro"><path class="zone" d="M70 290 Q170 275 290 290 Q305 360 290 430 Q170 445 75 430 Q55 360 70 290Z"/>
+        <circle class="num" cx="180" cy="318" r="13"/><text class="numt" x="180" y="322" text-anchor="middle">01</text>
+        <text class="lbl" x="180" y="348" text-anchor="middle">Centro</text>
+        <text class="sub" x="180" y="364" text-anchor="middle">Cathedral · Alcaicería</text>
+        <text class="walk" x="180" y="379" text-anchor="middle">★ your doorstep</text></a>
+      <a href="#gra-5" aria-label="05 Realejo"><path class="zone" d="M315 450 Q400 430 490 445 Q505 505 490 565 Q400 580 322 565 Q300 505 315 450Z"/>
+        <circle class="num" cx="405" cy="475" r="13"/><text class="numt" x="405" y="479" text-anchor="middle">05</text>
+        <text class="lbl" x="405" y="505" text-anchor="middle">Realejo</text>
+        <text class="sub" x="405" y="521" text-anchor="middle">Campo del Príncipe · tapas</text>
+        <text class="walk" x="405" y="536" text-anchor="middle">🚶 ~10 min</text></a>
+      <g aria-hidden="true">
+        <circle class="hotel" cx="245" cy="495" r="8"/><text class="hotelt" x="232" y="499" text-anchor="end">Meliá Granada</text>
+        <text class="lm" x="232" y="514" text-anchor="end">Puerta Real</text>
+        <circle class="dot" cx="315" cy="300" r="3.5"/><text class="lm" x="322" y="296">Plaza Nueva</text>
+        <circle class="dot" cx="225" cy="410" r="3.5"/><text class="lm" x="232" y="414">Cathedral</text>
+        <circle class="dot" cx="330" cy="185" r="3.5"/><text class="lm" x="337" y="189">Mirador S. Nicolás</text>
+        <text class="lm" x="275" y="460" text-anchor="middle">Darro runs under Reyes Católicos</text>
+      </g>
+    </svg>
+    <p class="sev-map-note">Simplified sketch, not to scale. Tap an area to jump to it below, or open the <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Meli%C3%A1+Granada">real map from the hotel</a>.</p>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Book ahead in Granada</h3>
+      <ul>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Parador+de+Granada">Parador de Granada</a> — booked ✓ Thu Dec 24, 1 PM</li>
+        <li><a class="ext" href="https://losmanueles.es/">Los Manueles</a> — classic; a likely Christmas Day lunch option, book now</li>
+        <li><a class="ext" href="https://www.lastomasas.com/en">Las Tomasas</a> / <a class="ext" href="https://www.carmenmiradordeaixa.com/">Carmen Mirador de Aixa</a> — Albaicín garden rooms with Alhambra views</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=La+Esquinita+de+Javi+Plaza+Mariana+Pineda+Granada">La Esquinita de Javi</a> — fried fish by the ración; reservations advised</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Chikito+Plaza+del+Campillo+Bajo+9+Granada">Chikito</a> — since 1976, 5 min from the hotel; habas con jamón</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Walk-in only</h3>
+      <ul>
+        <li><a class="ext" href="https://casacastaneda.es/">Bodegas Castañeda</a> — standing-room classic; go at opening</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Casa+Julio+Calle+Hermosa+5+Granada">Casa Julio</a> — tiny 1947 fried-fish bar off Plaza Nueva; no bookings</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Los+Diamantes+Calle+Navas+28+Granada">Los Diamantes</a> — always busy; expect to wait at peak</li>
+        <li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Aliatar+Calle+San+Sebasti%C3%A1n+4+Granada">Bar Aliatar</a> — 1947 sandwich bar; quick, cheap, kid-proof</li>
+        <li><a class="ext" href="https://www.tabernalatana.com/">La Tana</a> — small Realejo wine bar; come early or late</li>
+      </ul>
+      <p style="color:var(--ink-soft);font-size:.9rem"><b>Christmas warning:</b> on Dec 24 (Nochebuena) most bars close mid-afternoon and Dec 25 is largely shut. Not verified place by place, so call before you rely on any of these for those two days.</p>
+    </div>
+  </div>
+
   <div class="guide-divider"><span class="star sm"></span> Explore Granada by area <span class="chip core">Full group</span></div>
   <p class="lede" style="margin-bottom:10px">Built around the Alhambra + Parador lunch (Thu Dec 24), Christmas Day in the Albaicín, and a free Sat Dec 26. No car after Dec 24: taxi up the hills, walk down. Tap any name for Google Maps. 🧒 = kid-friendly · 🧭 = local picks.</p>
-  <nav class="area-jump"><a href="#gra-1">01 Centro</a><a href="#gra-2">02 Alhambra</a><a href="#gra-3">03 Albaicín</a><a href="#gra-4">04 Sacromonte</a><a href="#gra-5">05 Realejo</a><a href="#gra-trips">Day trips</a></nav>
+  <nav class="area-jump"><a href="#gra-1">01 Centro</a><a href="#gra-2">02 Alhambra</a><a href="#gra-3">03 Albaicín</a><a href="#gra-4">04 Sacromonte</a><a href="#gra-5">05 Realejo</a><a href="#gra-trips">Day trips</a><a href="#gra-dishes">🍽 What to order</a></nav>
   <div class="card area" id="gra-1">
     <div class="area-head"><span class="area-num mono">01</span><h3>Centro — your doorstep</h3></div>
     <div class="tags"><span class="tag am">Morning</span><span class="tag eve">Tapas</span><span class="tag kidtag">Kid-OK</span></div>
     <p class="tagline">Cathedral, the Royal Chapel, the old silk market, and Granada's famous free tapas.</p>
     <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=Meli%C3%A1+Granada&destination=Catedral+de+Granada&travelmode=walking">You're here</a></p>
     <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Capilla+Real+de+Granada">Cathedral + Capilla Real</a> <span class="note">— tombs of Ferdinand and Isabella (Dec 26 plan).</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Alcaicer%C3%ADa+Granada">Alcaicería</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— the old Moorish silk bazaar, now lanes of stalls.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Plaza+Bib-Rambla+Granada">Plaza Bib-Rambla</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— flower stalls and cafés; easy with kids.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Mercado+San+Agust%C3%ADn+Granada">Mercado San Agustín</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— Granada's best food market, with a tapas bar inside.</span></li></ul>
-    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Los+Diamantes+Calle+Navas+28+Granada">Los Diamantes</a> <span class="note">— fried-fish temple since 1942; also on Plaza Nueva. One source says Navas closes Sun–Mon.</span></li><li><a class="ext" href="https://casacastaneda.es/">Bodegas Castañeda</a> <span class="note">— classic bodega (already on your list).</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Po%C3%AB+Calle+Ver%C3%B3nica+de+la+Magdalena+40+Granada">Bar Poë</a> <span class="note">— family-run, huge international-style tapas with each drink.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+%C3%81vila+Calle+Ver%C3%B3nica+de+la+Magdalena+Granada">Bar Ávila</a> <span class="note">— a locals' favorite, said to give the most generous tapas.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Los+Diamantes+Calle+Navas+28+Granada">Los Diamantes</a> <span class="note">— fried-fish temple since 1942; also on Plaza Nueva. One source says Navas closes Sun–Mon.</span></li><li><a class="ext" href="https://casacastaneda.es/">Bodegas Castañeda</a> <span class="note">— classic bodega (already on your list).</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Po%C3%AB+Calle+Ver%C3%B3nica+de+la+Magdalena+40+Granada">Bar Poë</a> <span class="note">— family-run, huge international-style tapas with each drink.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+%C3%81vila+Calle+Ver%C3%B3nica+de+la+Magdalena+Granada">Bar Ávila</a> <span class="note">— a locals' favorite, said to give the most generous tapas.</span></li></ul><div class="local"><h4>🧭 Like a local</h4><p class="note-sm">Granada still gives a free tapa with every drink. Order a caña, see what comes.</p><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Casa+Julio+Calle+Hermosa+5+Granada">Casa Julio</a> <span class="note">— tiny 1947 bar on a side street off Plaza Nueva; fish fried to order. Standing room only.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Aliatar+Calle+San+Sebasti%C3%A1n+4+Granada">Bar Aliatar</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— since 1947 near Bib-Rambla; locals queue for the sopón (tuna and tomato) roll. Good fast lunch for the 4-year-old.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Chikito+Plaza+del+Campillo+Bajo+9+Granada">Chikito</a> <span class="note">— old literary café-turned-restaurant near the hotel; habas con jamón, lomo.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+F%C3%BAtbol+Plaza+Mariana+Pineda+Granada">Café Fútbol</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— the city’s churros-and-chocolate spot since 1903, 3 min from the hotel. Your Dec 25 hot chocolate.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Casa+Ysla+Granada">Casa Ysla</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— pionono bakery from Santa Fe, with shops in the center. Buy a box for the train.</span></li></ul></div>
   </div>
   <div class="card area" id="gra-2">
     <div class="area-head"><span class="area-num mono">02</span><h3>The Alhambra hill</h3></div>
@@ -1620,7 +1865,7 @@ footer{
     <p class="tagline">10:00 entry and 1:00 PM lunch at the Parador are set. Afterward, walk down through the woods instead of taxiing.</p>
     <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=Meli%C3%A1+Granada&destination=Alhambra+Granada&travelmode=driving">Taxi up</a></p>
     <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://tickets.alhambra-patronato.es/en/">Alhambra — 10:00 entry</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— booked ✓; Nasrid Palaces are time-slotted.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Generalife+Granada">Generalife gardens</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— the summer palace gardens, best for little legs.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Cuesta+de+Gom%C3%A9rez+Granada">Bosque de la Alhambra walk down</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— the wooded slope down to Plaza Nueva.</span></li></ul>
-    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Parador+de+Granada">Parador de Granada — 1:00 PM</a> <span class="note">— booked ✓, inside the grounds.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Parador+de+Granada">Parador de Granada — 1:00 PM</a> <span class="note">— booked ✓, inside the grounds.</span></li></ul><div class="local"><h4>🧭 Like a local</h4><p class="note-sm">Locals use the hill for walks, not just tickets.</p><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Carmen+de+los+M%C3%A1rtires+Granada">Carmen de los Mártires</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— free 19th-century garden on the Alhambra hill with peacocks and ponds; check winter hours.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Cuesta+de+Gom%C3%A9rez+Granada">Cuesta de Gomérez guitar makers</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— luthier workshops on the lane up from Plaza Nueva; you can watch guitars being built.</span></li></ul></div>
   </div>
   <div class="card area" id="gra-3">
     <div class="area-head"><span class="area-num mono">03</span><h3>Albaicín</h3></div>
@@ -1636,7 +1881,7 @@ footer{
     <p class="tagline">The cave neighborhood above the Albaicín: walk the Camino del Sacromonte by day, flamenco by night.</p>
     <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=Meli%C3%A1+Granada&destination=Camino+del+Sacromonte+Granada&travelmode=driving">Taxi / bus ~10 min</a></p>
     <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Camino+del+Sacromonte+Granada">Camino del Sacromonte</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— daytime walk past the cave houses; no shade, bring water.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Abad%C3%ADa+del+Sacromonte+Granada">Abadía del Sacromonte</a> <span class="note">— abbey crowning the hill.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Ermita+de+San+Miguel+Alto+Granada">Ermita de San Miguel Alto</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— higher and quieter than San Nicolás.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Cueva+de+la+Roc%C3%ADo+Granada">Cave flamenco</a> <span class="note">— Cueva de la Rocío, or Jardines de Zoraya (garden restaurant + stage).</span></li></ul>
-    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Pibe+Sacromonte+Granada">Bar Pibe</a> <span class="note">— keeps its local feel on the main lane.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Pibe+Sacromonte+Granada">Bar Pibe</a> <span class="note">— keeps its local feel on the main lane.</span></li></ul><div class="local"><h4>🧭 Like a local</h4><p class="note-sm">Sacromonte is still a lived-in neighborhood; go by day first.</p><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Museo+Cuevas+del+Sacromonte+Granada">Museo Cuevas del Sacromonte</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— furnished cave homes showing how families lived here; easy and interesting for kids.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Pe%C3%B1a+La+Plater%C3%ADa+Granada">Peña La Platería</a> <span class="note">— one of Spain’s oldest flamenco clubs, in the Albaicín; members’ nights, sometimes open to visitors. Check the program.</span></li></ul></div>
   </div>
   <div class="card area" id="gra-5">
     <div class="area-head"><span class="area-num mono">05</span><h3>Realejo — the locals' tapas barrio</h3></div>
@@ -1644,11 +1889,95 @@ footer{
     <p class="tagline">The old Jewish quarter and the best free tapas in town, because the bars serve regulars. Your Dec 26 tapas crawl belongs here.</p>
     <p class="getthere"><b>Get there:</b> <a class="ext" href="https://www.google.com/maps/dir/?api=1&origin=Meli%C3%A1+Granada&destination=Campo+del+Pr%C3%ADncipe+Granada&travelmode=walking">Walk ~10 min</a></p>
     <h4>👀 Do &amp; see</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Campo+del+Pr%C3%ADncipe+Granada">Campo del Príncipe</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— plaza tables under plane trees, ringed by bars.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Calle+Molinos+Granada">Calle Molinos &amp; Santa Escolástica</a> <span class="note">— bar-to-bar; order a drink and the tapa comes free.</span></li></ul>
-    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://losmanueles.es/">Los Manueles</a> <span class="note">— classic Granada (on your list).</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=La+Botiller%C3%ADa+Calle+Varela+10+Granada">La Botillería</a> <span class="note">— Realejo tapas restaurant.</span></li></ul><h4>🍷 Drinks</h4><ul class="spots"><li><a class="ext" href="https://www.tabernalatana.com/">Taberna La Tana</a> <span class="note">— the wine bar, with a deep Spanish list; small, so go early.</span></li></ul>
+    <h4>🍽 Eat</h4><ul class="spots"><li><a class="ext" href="https://losmanueles.es/">Los Manueles</a> <span class="note">— classic Granada (on your list).</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=La+Botiller%C3%ADa+Calle+Varela+10+Granada">La Botillería</a> <span class="note">— Realejo tapas restaurant.</span></li></ul><h4>🍷 Drinks</h4><ul class="spots"><li><a class="ext" href="https://www.tabernalatana.com/">Taberna La Tana</a> <span class="note">— the wine bar, with a deep Spanish list; small, so go early.</span></li></ul><div class="local"><h4>🧭 Like a local</h4><p class="note-sm">Realejo is where Granadinos tapear on a weeknight.</p><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Calle+Santiago+Realejo+Granada">Niño de las Pinturas murals</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— street art by Granada’s best-known muralist, scattered through the lanes around Calle Santiago and Cuesta del Realejo.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Candela+Realejo+Granada">Bar Candela</a> <span class="note">— neighborhood bar for montaditos with your free tapa.</span></li><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Cervecer%C3%ADa+Arrabal+Granada">Cervecería Arrabal</a> <span class="note">— frozen-mug beer and plain good tapas; a low-key first stop.</span></li></ul></div>
   </div>
   <div class="card area" id="gra-trips">
     <div class="area-head"><span class="area-num mono">→</span><h3>Day trips (Sat Dec 26)</h3></div>
     <p class="tagline">The car is gone after Dec 24, so use the bus, a taxi, or a guided tour.</p><h4>❄️ Sierra Nevada (Pradollano)</h4><ul class="spots"><li><a class="ext" href="https://sierranevada.es/">Sierra Nevada ski area</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— ~45 min by bus (~€6). Sledging area, ice rink and snow play for kids. Early-season snow can be marginal, so check sierranevada.es the week before.</span></li></ul><h4>🏔 Las Alpujarras</h4><ul class="spots"><li><a class="ext" href="https://www.google.com/maps/search/?api=1&query=Pampaneira+Granada">Pampaneira · Bubión · Capileira</a><span class="kid" title="Kid-friendly">🧒</span> <span class="note">— white villages with flat roofs and chimneys on Sierra Nevada's south side, ~50 km away; Pampaneira has a chocolate factory and weavers. Guided tours run 7–10 hours.</span></li></ul><p class="callout" style="margin-bottom:0">Dec 25–26: many bars close or run short hours. Lock in the Christmas lunch, then improvise tapas on the 26th.</p>
+  </div>
+
+  <div class="guide-divider" id="gra-dishes"><span class="star sm"></span> What to order in Granada</div>
+  <p class="lede" style="margin-bottom:10px">Moorish sweet-and-savory, mountain ham from the Alpujarras, and the free tapa with every drink. Capitals show the stressed syllable; Granadinos swallow the final "s", so "habas" sounds like "AH-bah".</p>
+  <div class="dish-grid">
+    <div class="card dish">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Broad%20beans%20and%20ham%20with%20Malaga%20wine%2C%20Bar%20Lo%20Gueno%2C%20Malaga.jpg?width=640" alt="Habas con jamón" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+      <div class="dish-body">
+        <h3>Habas con Jamón</h3>
+        <p class="en">Broad beans with ham</p>
+        <span class="say" title="How to say it">🗣 AH-bahs kohn hah-MOHN</span>
+        <p>Young broad beans sautéed with cured ham, garlic and onion. The tapa Granadinos call their own, especially in winter and spring.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Los+Manueles+Granada">Los Manueles</a>, <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Chikito+Plaza+del+Campillo+Bajo+9+Granada">Chikito</a></p>
+      </div>
+      <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Broad%20beans%20and%20ham%20with%20Malaga%20wine%2C%20Bar%20Lo%20Gueno%2C%20Malaga.jpg">Wikimedia Commons</a> (free license, see file page)</p>
+    </div>
+    <div class="card dish">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Berenjenas%20con%20miel%20de%20ca%C3%B1a%20La%20Gamba%20de%20ORO.jpg?width=640" alt="Berenjenas con miel de caña" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+      <div class="dish-body">
+        <h3>Berenjenas con Miel de Caña</h3>
+        <p class="en">Fried eggplant with cane honey</p>
+        <span class="say" title="How to say it">🗣 beh-rehn-HEH-nahs kohn mee-EHL deh KAH-nyah</span>
+        <p>Thin fried eggplant sticks drizzled with dark sugarcane molasses from the Granada coast. Salty, crunchy and sweet; kids usually love them.</p>
+      </div>
+      <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Berenjenas%20con%20miel%20de%20ca%C3%B1a%20La%20Gamba%20de%20ORO.jpg">Wikimedia Commons</a> (free license, see file page)</p>
+    </div>
+    <div class="card dish">
+      <div class="dish-body">
+        <h3>Tortilla del Sacromonte</h3>
+        <p class="en">Sacromonte omelette</p>
+        <span class="say" title="How to say it">🗣 tor-TEE-yah del sah-kroh-MOHN-teh</span>
+        <p>An omelette with lamb brains and sweetbreads (sometimes testicles), ham and peas. An old Sacromonte dish; say "sin sesos" if you want a tamer version.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Los+Manueles+Granada">Los Manueles</a></p>
+      </div>
+    </div>
+    <div class="card dish">
+      <div class="dish-body">
+        <h3>Remojón Granadino</h3>
+        <p class="en">Orange and salt-cod salad</p>
+        <span class="say" title="How to say it">🗣 reh-moh-HOHN grah-nah-DEE-noh</span>
+        <p>Orange segments, desalted cod, olives, onion and olive oil, sometimes hard-boiled egg. A winter dish, built around December’s oranges.</p>
+      </div>
+    </div>
+    <div class="card dish">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Plato%20alpujarre%C3%B1o.jpg?width=640" alt="Plato alpujarreño" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+      <div class="dish-body">
+        <h3>Plato Alpujarreño</h3>
+        <p class="en">Alpujarras mountain plate</p>
+        <span class="say" title="How to say it">🗣 PLAH-toh ahl-poo-hah-RREH-nyoh</span>
+        <p>Fried potatoes, peppers, a fried egg, morcilla, chorizo and Trevélez ham. A farmer’s plate from the villages on your Dec 26 day-trip list; one is plenty for two.</p>
+      </div>
+      <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Plato%20alpujarre%C3%B1o.jpg">Wikimedia Commons</a> (free license, see file page)</p>
+    </div>
+    <div class="card dish">
+      <div class="dish-body">
+        <h3>Pescaíto Frito</h3>
+        <p class="en">Fried fish</p>
+        <span class="say" title="How to say it">🗣 pehs-kah-EE-toh FREE-toh</span>
+        <p>Anchovies, squid, small fish, fried light. Granada is inland but takes this seriously, with fish brought up from the coast daily.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Casa+Julio+Calle+Hermosa+5+Granada">Casa Julio</a>, <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Bar+Los+Diamantes+Calle+Navas+28+Granada">Los Diamantes</a></p>
+      </div>
+    </div>
+    <div class="card dish">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Granada%20-%20Pionono.jpg?width=640" alt="Piononos" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+      <div class="dish-body">
+        <h3>Piononos</h3>
+        <p class="en">Syrup-soaked cream cakes</p>
+        <span class="say" title="How to say it">🗣 pee-oh-NOH-nohs</span>
+        <p>Small rolls of syrup-soaked sponge with custard and a burnt-sugar cap, invented in nearby Santa Fe and named after Pope Pius IX. One bite each.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Casa+Ysla+Granada">Casa Ysla</a></p>
+      </div>
+      <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Granada%20-%20Pionono.jpg">Wikimedia Commons</a> (free license, see file page)</p>
+    </div>
+    <div class="card dish">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate%20con%20churros%20%2827343655726%29.jpg?width=640" alt="Churros con chocolate" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>
+      <div class="dish-body">
+        <h3>Churros con Chocolate</h3>
+        <p class="en">Fried dough with thick chocolate</p>
+        <span class="say" title="How to say it">🗣 CHOO-rrohs kohn choh-koh-LAH-teh</span>
+        <p>Not Granada-only, but the Christmas ritual here. Thick hot chocolate for dipping; ask for porras if you want the fatter kind.</p>
+        <p class="tryit">On this page: <a class="ext" href="https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+F%C3%BAtbol+Plaza+Mariana+Pineda+Granada">Café Fútbol</a></p>
+      </div>
+      <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Chocolate%20con%20churros%20%2827343655726%29.jpg">Wikimedia Commons</a> (free license, see file page)</p>
+    </div>
   </div>
 
   <div class="travel"><span class="mode">Next → Madrid, Dec 27</span><span class="dur">AVE high-speed train · 3h 30m</span></div>
